@@ -1,0 +1,421 @@
+/* Styles for the non-Figma pages (blog, search, Contact Form 7, WordPress content).
+   Imported into Tailwind's base layer from globals.css, so utilities always win. */
+/* ---------- Design tokens ---------- */
+:root {
+  --bg: #ffffff;
+  --surface: #f5fbfe;
+  --text: #16181d;
+  --muted: #5f6673;
+  --border: #e3e6eb;
+  --accent: #2b85bb;
+  --accent-contrast: #ffffff;
+  --radius: 12px;
+  --max: 1120px;
+  --font: var(--font-montserrat), system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* ---------- Base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  margin: 0 0 0.5em;
+}
+h1 {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+}
+
+.search-form button,
+.wpcf7 button {
+  background: var(--accent);
+  color: var(--accent-contrast);
+  border: 0;
+  border-radius: 8px;
+  padding: 0.6rem 1.1rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.page-container {
+  width: 100%;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.main {
+  flex: 1;
+  padding-top: 2.5rem;
+  padding-bottom: 4rem;
+}
+
+.muted {
+  color: var(--muted);
+}
+.meta {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.lead {
+  font-size: 1.2rem;
+  color: var(--muted);
+  max-width: 60ch;
+}
+
+/* ---------- Sections ---------- */
+.hero {
+  padding: 2rem 0 3rem;
+}
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* ---------- Post grid / cards ---------- */
+.post-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+.post-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.post-card-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.post-card-body {
+  padding: 1.1rem 1.25rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+}
+.post-card h3 {
+  font-size: 1.15rem;
+  margin: 0;
+}
+.post-card h3 a {
+  color: var(--text);
+}
+.post-card p {
+  margin: 0;
+  flex: 1;
+}
+
+.pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 1.5rem;
+}
+.post-card .pill {
+  align-self: flex-start;
+}
+.pill {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  color: var(--accent);
+}
+
+/* ---------- Pagination ---------- */
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2.5rem;
+}
+
+/* ---------- Search ---------- */
+.search-form {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1rem 0 1.5rem;
+  max-width: 520px;
+}
+.search-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.6rem 0.85rem;
+  font: inherit;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+/* ---------- Single post / page ---------- */
+.single {
+  max-width: 760px;
+  margin: 0 auto;
+}
+.single-header {
+  margin-bottom: 1.5rem;
+}
+.featured-image {
+  width: 100%;
+  border-radius: var(--radius);
+  margin-bottom: 2rem;
+}
+
+/* ---------- WordPress block content ---------- */
+.wp-content {
+  font-size: 1.075rem;
+}
+.wp-content > * {
+  margin-top: 0;
+  margin-bottom: 1.25em;
+}
+.wp-content h2,
+.wp-content h3 {
+  margin-top: 1.75em;
+}
+.wp-content img {
+  border-radius: 8px;
+}
+.wp-content figure {
+  margin-left: 0;
+  margin-right: 0;
+}
+.wp-content figcaption {
+  font-size: 0.875rem;
+  color: var(--muted);
+  text-align: center;
+}
+.wp-content blockquote {
+  border-left: 4px solid var(--accent);
+  margin-left: 0;
+  padding-left: 1.25rem;
+  color: var(--muted);
+}
+.wp-content pre {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem;
+  overflow-x: auto;
+}
+.wp-content table {
+  width: 100%;
+  border-collapse: collapse;
+  display: block;
+  overflow-x: auto;
+}
+.wp-content th,
+.wp-content td {
+  border: 1px solid var(--border);
+  padding: 0.5rem 0.75rem;
+}
+.wp-content .aligncenter {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+.wp-content .wp-block-columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+.wp-content .wp-block-column {
+  flex: 1 1 240px;
+}
+.wp-content .wp-block-button__link {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+}
+.wp-content iframe {
+  max-width: 100%;
+}
+
+.error-detail {
+  background: var(--surface);
+  padding: 1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+
+.front-page {
+  margin-bottom: 3rem;
+}
+
+/* ---------- Contact Form 7 ---------- */
+.wpcf7 {
+  max-width: 640px;
+  margin: 2rem 0;
+}
+.wpcf7-form p {
+  margin: 0 0 1.1rem;
+}
+.wpcf7-form label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+.wpcf7-form-control-wrap {
+  display: block;
+  margin-top: 0.35rem;
+}
+.wpcf7-form input[type="text"],
+.wpcf7-form input[type="email"],
+.wpcf7-form input[type="tel"],
+.wpcf7-form input[type="url"],
+.wpcf7-form input[type="number"],
+.wpcf7-form input[type="date"],
+.wpcf7-form select,
+.wpcf7-form textarea {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  font: inherit;
+  font-weight: 400;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.wpcf7-form textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+.wpcf7-form input:focus,
+.wpcf7-form select:focus,
+.wpcf7-form textarea:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+  border-color: var(--accent);
+}
+.wpcf7-list-item {
+  display: inline-block;
+  margin: 0 1rem 0 0;
+  font-weight: 400;
+}
+.wpcf7-form input[type="submit"] {
+  background: var(--accent);
+  color: var(--accent-contrast);
+  border: 0;
+  border-radius: 8px;
+  padding: 0.7rem 1.4rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.wpcf7-form input[type="submit"]:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+.wpcf7-spinner {
+  display: none;
+}
+.wpcf7-not-valid {
+  border-color: #d63638 !important;
+}
+.wpcf7-not-valid-tip {
+  display: block;
+  margin-top: 0.3rem;
+  color: #d63638;
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+.wpcf7-response-output {
+  margin: 1rem 0 0;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border: 1px solid transparent;
+}
+.wpcf7-response-output:empty {
+  display: none;
+}
+.wpcf7-form.sent .wpcf7-response-output {
+  border-color: #46b450;
+  background: color-mix(in srgb, #46b450 10%, transparent);
+}
+.wpcf7-form.invalid .wpcf7-response-output,
+.wpcf7-form.unaccepted .wpcf7-response-output {
+  border-color: #dba617;
+  background: color-mix(in srgb, #dba617 10%, transparent);
+}
+.wpcf7-form.failed .wpcf7-response-output,
+.wpcf7-form.spam .wpcf7-response-output,
+.wpcf7-form.aborted .wpcf7-response-output {
+  border-color: #d63638;
+  background: color-mix(in srgb, #d63638 10%, transparent);
+}
+.screen-reader-response,
+.wpcf7 .hidden-fields-container {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+/* Tailwind's preflight removes list markers; WordPress content needs them back. */
+.wp-content ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+}
+.wp-content ol {
+  list-style: decimal;
+  padding-left: 1.5rem;
+}
+.wp-content h2 {
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+.wp-content h3 {
+  font-weight: 600;
+}

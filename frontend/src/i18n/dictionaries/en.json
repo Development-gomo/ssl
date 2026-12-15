@@ -1,0 +1,47 @@
+{
+  "nav": {
+    "blog": "Blog",
+    "search": "Search",
+    "mainNavigation": "Main navigation",
+    "language": "Language"
+  },
+  "home": {
+    "latestPosts": "Latest posts",
+    "viewAll": "View all →"
+  },
+  "blog": {
+    "title": "Blog",
+    "noPosts": "No posts found.",
+    "backToBlog": "← Back to blog",
+    "loading": "Loading…",
+    "by": "by"
+  },
+  "pagination": {
+    "label": "Pagination",
+    "newer": "← Newer",
+    "older": "Older →",
+    "pageOf": "Page {page} of {total}"
+  },
+  "search": {
+    "title": "Search",
+    "placeholder": "Search…",
+    "button": "Search",
+    "prompt": "Type something to search the site.",
+    "results": "{count} results for “{query}”",
+    "oneResult": "1 result for “{query}”"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you’re looking for doesn’t exist or has moved.",
+    "backHome": "← Back home"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "text": "We couldn’t load this content. Please try again in a moment.",
+    "retry": "Try again"
+  },
+  "form": {
+    "sending": "Sending…",
+    "networkError": "The message could not be sent. Please check your connection and try again."
+  }
+}

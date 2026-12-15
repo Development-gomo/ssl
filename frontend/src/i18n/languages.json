@@ -1,0 +1,23 @@
+{
+  "default": "sv",
+  "languages": [
+    {
+      "code": "sv",
+      "slug": "sv",
+      "locale": "sv_SE",
+      "hreflang": "sv-SE",
+      "native_name": "Svenska",
+      "english_name": "Svenska",
+      "default": true
+    },
+    {
+      "code": "en-us",
+      "slug": "en",
+      "locale": "en_US",
+      "hreflang": "en-US",
+      "native_name": "English",
+      "english_name": "Engelska",
+      "default": false
+    }
+  ]
+}

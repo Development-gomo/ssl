@@ -1,0 +1,47 @@
+{
+  "nav": {
+    "blog": "Blogg",
+    "search": "Sök",
+    "mainNavigation": "Huvudmeny",
+    "language": "Språk"
+  },
+  "home": {
+    "latestPosts": "Senaste inläggen",
+    "viewAll": "Visa alla →"
+  },
+  "blog": {
+    "title": "Blogg",
+    "noPosts": "Inga inlägg hittades.",
+    "backToBlog": "← Tillbaka till bloggen",
+    "loading": "Laddar…",
+    "by": "av"
+  },
+  "pagination": {
+    "label": "Sidnumrering",
+    "newer": "← Nyare",
+    "older": "Äldre →",
+    "pageOf": "Sida {page} av {total}"
+  },
+  "search": {
+    "title": "Sök",
+    "placeholder": "Sök…",
+    "button": "Sök",
+    "prompt": "Skriv något för att söka på webbplatsen.",
+    "results": "{count} träffar för ”{query}”",
+    "oneResult": "1 träff för ”{query}”"
+  },
+  "notFound": {
+    "title": "Sidan hittades inte",
+    "text": "Sidan du letar efter finns inte eller har flyttats.",
+    "backHome": "← Till startsidan"
+  },
+  "error": {
+    "title": "Något gick fel",
+    "text": "Vi kunde inte ladda innehållet. Försök igen om en stund.",
+    "retry": "Försök igen"
+  },
+  "form": {
+    "sending": "Skickar…",
+    "networkError": "Meddelandet kunde inte skickas. Kontrollera din anslutning och försök igen."
+  }
+}

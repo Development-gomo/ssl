@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="13.0001" height="10" viewBox="0 0 13.0001 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Vector 3">
+<path d="M6.50003 9.00001L1.00003 1.00001C6.13336 5.52175 10.1667 2.85508 12 1.00001L6.50003 9.00001Z" fill="#7899AC"/>
+<mask id="stroke0_0_4" maskUnits="userSpaceOnUse" x="3.12328e-05" y="6.19888e-06" width="13" height="10" fill="black">
+<rect fill="white" x="3.12328e-05" y="6.19888e-06" width="13" height="10"/>
+<path d="M6.50003 9.00001L1.00003 1.00001C6.13336 5.52175 10.1667 2.85508 12 1.00001L6.50003 9.00001Z"/>
+</mask>
+<path d="M1.00003 1.00001L6.50003 9.00001L12 1.00001C10.1667 2.85508 6.13336 5.52175 1.00003 1.00001Z" stroke-width="2" stroke-linejoin="round" stroke="#7899AC" mask="url(#stroke0_0_4)"/>
+</g>
+</svg>

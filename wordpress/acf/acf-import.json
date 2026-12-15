@@ -1,0 +1,4025 @@
+[
+    {
+        "key": "post_type_ssl_case",
+        "title": "Customer Cases",
+        "menu_order": 0,
+        "active": true,
+        "post_type": "case",
+        "advanced_configuration": true,
+        "import_source": "",
+        "import_date": "",
+        "labels": {
+            "name": "Customer Cases",
+            "singular_name": "Customer Case",
+            "menu_name": "Customer Cases",
+            "add_new": "Add New",
+            "add_new_item": "Add New Customer Case",
+            "edit_item": "Edit Customer Case",
+            "new_item": "New Customer Case",
+            "view_item": "View Customer Case",
+            "search_items": "Search Customer Cases",
+            "not_found": "No customer cases found",
+            "not_found_in_trash": "No customer cases found in Trash",
+            "all_items": "All Customer Cases"
+        },
+        "description": "",
+        "public": true,
+        "hierarchical": false,
+        "exclude_from_search": false,
+        "publicly_queryable": true,
+        "show_ui": true,
+        "show_in_menu": true,
+        "admin_menu_parent": "",
+        "show_in_admin_bar": true,
+        "show_in_nav_menus": true,
+        "show_in_rest": true,
+        "rest_base": "cases",
+        "rest_namespace": "wp/v2",
+        "rest_controller_class": "WP_REST_Posts_Controller",
+        "menu_position": 21,
+        "menu_icon": "dashicons-portfolio",
+        "rename_capabilities": false,
+        "singular_capability_name": "post",
+        "plural_capability_name": "posts",
+        "supports": [
+            "title",
+            "editor",
+            "thumbnail",
+            "revisions"
+        ],
+        "taxonomies": "",
+        "has_archive": false,
+        "has_archive_slug": "",
+        "rewrite": {
+            "permalink_rewrite": "custom_permalink",
+            "slug": "customer-cases",
+            "with_front": "0",
+            "feeds": "0",
+            "pages": "1"
+        },
+        "query_var": "post_type_key",
+        "query_var_name": "",
+        "can_export": true,
+        "delete_with_user": false,
+        "register_meta_box_cb": "",
+        "enter_title_here": ""
+    },
+    {
+        "key": "post_type_ssl_service",
+        "title": "Services",
+        "menu_order": 0,
+        "active": true,
+        "post_type": "service",
+        "advanced_configuration": true,
+        "import_source": "",
+        "import_date": "",
+        "labels": {
+            "name": "Services",
+            "singular_name": "Service",
+            "menu_name": "Services",
+            "add_new": "Add New",
+            "add_new_item": "Add New Service",
+            "edit_item": "Edit Service",
+            "new_item": "New Service",
+            "view_item": "View Service",
+            "search_items": "Search Services",
+            "not_found": "No services found",
+            "not_found_in_trash": "No services found in Trash",
+            "all_items": "All Services"
+        },
+        "description": "",
+        "public": true,
+        "hierarchical": false,
+        "exclude_from_search": false,
+        "publicly_queryable": true,
+        "show_ui": true,
+        "show_in_menu": true,
+        "admin_menu_parent": "",
+        "show_in_admin_bar": true,
+        "show_in_nav_menus": true,
+        "show_in_rest": true,
+        "rest_base": "services",
+        "rest_namespace": "wp/v2",
+        "rest_controller_class": "WP_REST_Posts_Controller",
+        "menu_position": 21,
+        "menu_icon": "dashicons-car",
+        "rename_capabilities": false,
+        "singular_capability_name": "post",
+        "plural_capability_name": "posts",
+        "supports": [
+            "title",
+            "editor",
+            "excerpt",
+            "thumbnail",
+            "page-attributes",
+            "revisions"
+        ],
+        "taxonomies": "",
+        "has_archive": false,
+        "has_archive_slug": "",
+        "rewrite": {
+            "permalink_rewrite": "custom_permalink",
+            "slug": "solutions",
+            "with_front": "0",
+            "feeds": "0",
+            "pages": "1"
+        },
+        "query_var": "post_type_key",
+        "query_var_name": "",
+        "can_export": true,
+        "delete_with_user": false,
+        "register_meta_box_cb": "",
+        "enter_title_here": ""
+    },
+    {
+        "key": "post_type_ssl_industry",
+        "title": "Industries",
+        "menu_order": 0,
+        "active": true,
+        "post_type": "industry",
+        "advanced_configuration": true,
+        "import_source": "",
+        "import_date": "",
+        "labels": {
+            "name": "Industries",
+            "singular_name": "Industry",
+            "menu_name": "Industries",
+            "add_new": "Add New",
+            "add_new_item": "Add New Industry",
+            "edit_item": "Edit Industry",
+            "new_item": "New Industry",
+            "view_item": "View Industry",
+            "search_items": "Search Industries",
+            "not_found": "No industries found",
+            "not_found_in_trash": "No industries found in Trash",
+            "all_items": "All Industries"
+        },
+        "description": "",
+        "public": true,
+        "hierarchical": false,
+        "exclude_from_search": false,
+        "publicly_queryable": true,
+        "show_ui": true,
+        "show_in_menu": true,
+        "admin_menu_parent": "",
+        "show_in_admin_bar": true,
+        "show_in_nav_menus": true,
+        "show_in_rest": true,
+        "rest_base": "industries",
+        "rest_namespace": "wp/v2",
+        "rest_controller_class": "WP_REST_Posts_Controller",
+        "menu_position": 21,
+        "menu_icon": "dashicons-building",
+        "rename_capabilities": false,
+        "singular_capability_name": "post",
+        "plural_capability_name": "posts",
+        "supports": [
+            "title",
+            "editor",
+            "excerpt",
+            "thumbnail",
+            "page-attributes",
+            "revisions"
+        ],
+        "taxonomies": "",
+        "has_archive": false,
+        "has_archive_slug": "",
+        "rewrite": {
+            "permalink_rewrite": "custom_permalink",
+            "slug": "industries",
+            "with_front": "0",
+            "feeds": "0",
+            "pages": "1"
+        },
+        "query_var": "post_type_key",
+        "query_var_name": "",
+        "can_export": true,
+        "delete_with_user": false,
+        "register_meta_box_cb": "",
+        "enter_title_here": ""
+    },
+    {
+        "key": "post_type_ssl_team",
+        "title": "Team Members",
+        "menu_order": 0,
+        "active": true,
+        "post_type": "team",
+        "advanced_configuration": true,
+        "import_source": "",
+        "import_date": "",
+        "labels": {
+            "name": "Team Members",
+            "singular_name": "Team Member",
+            "menu_name": "Team Members",
+            "add_new": "Add New",
+            "add_new_item": "Add New Team Member",
+            "edit_item": "Edit Team Member",
+            "new_item": "New Team Member",
+            "view_item": "View Team Member",
+            "search_items": "Search Team Members",
+            "not_found": "No team members found",
+            "not_found_in_trash": "No team members found in Trash",
+            "all_items": "All Team Members"
+        },
+        "description": "",
+        "public": true,
+        "hierarchical": false,
+        "exclude_from_search": true,
+        "publicly_queryable": false,
+        "show_ui": true,
+        "show_in_menu": true,
+        "admin_menu_parent": "",
+        "show_in_admin_bar": false,
+        "show_in_nav_menus": false,
+        "show_in_rest": true,
+        "rest_base": "team",
+        "rest_namespace": "wp/v2",
+        "rest_controller_class": "WP_REST_Posts_Controller",
+        "menu_position": 22,
+        "menu_icon": "dashicons-groups",
+        "rename_capabilities": false,
+        "singular_capability_name": "post",
+        "plural_capability_name": "posts",
+        "supports": [
+            "title",
+            "thumbnail",
+            "page-attributes"
+        ],
+        "taxonomies": "",
+        "has_archive": false,
+        "has_archive_slug": "",
+        "rewrite": {
+            "permalink_rewrite": "no_permalink"
+        },
+        "query_var": "none",
+        "query_var_name": "",
+        "can_export": true,
+        "delete_with_user": false,
+        "register_meta_box_cb": "",
+        "enter_title_here": "Name"
+    },
+    {
+        "key": "post_type_ssl_destination",
+        "title": "Destinations",
+        "menu_order": 0,
+        "active": true,
+        "post_type": "destination",
+        "advanced_configuration": true,
+        "import_source": "",
+        "import_date": "",
+        "labels": {
+            "name": "Destinations",
+            "singular_name": "Destination",
+            "menu_name": "Destinations",
+            "add_new": "Add New",
+            "add_new_item": "Add New Destination",
+            "edit_item": "Edit Destination",
+            "new_item": "New Destination",
+            "view_item": "View Destination",
+            "search_items": "Search Destinations",
+            "not_found": "No destinations found",
+            "not_found_in_trash": "No destinations found in Trash",
+            "all_items": "All Destinations"
+        },
+        "description": "",
+        "public": true,
+        "hierarchical": false,
+        "exclude_from_search": true,
+        "publicly_queryable": false,
+        "show_ui": true,
+        "show_in_menu": true,
+        "admin_menu_parent": "",
+        "show_in_admin_bar": false,
+        "show_in_nav_menus": false,
+        "show_in_rest": true,
+        "rest_base": "destinations",
+        "rest_namespace": "wp/v2",
+        "rest_controller_class": "WP_REST_Posts_Controller",
+        "menu_position": 22,
+        "menu_icon": "dashicons-location-alt",
+        "rename_capabilities": false,
+        "singular_capability_name": "post",
+        "plural_capability_name": "posts",
+        "supports": [
+            "title",
+            "page-attributes"
+        ],
+        "taxonomies": "",
+        "has_archive": false,
+        "has_archive_slug": "",
+        "rewrite": {
+            "permalink_rewrite": "no_permalink"
+        },
+        "query_var": "none",
+        "query_var_name": "",
+        "can_export": true,
+        "delete_with_user": false,
+        "register_meta_box_cb": "",
+        "enter_title_here": ""
+    },
+    {
+        "key": "ui_options_page_ssl_site_settings",
+        "title": "Theme Options",
+        "active": true,
+        "menu_order": 0,
+        "page_title": "Theme Options",
+        "menu_slug": "theme-options",
+        "parent_slug": "none",
+        "advanced_configuration": true,
+        "icon_url": "dashicons-admin-settings",
+        "menu_title": "Theme Options",
+        "position": 59,
+        "redirect": false,
+        "description": "",
+        "update_button": "Update",
+        "updated_message": "Options Updated",
+        "capability": "edit_theme_options",
+        "data_storage": "options",
+        "post_id": "",
+        "autoload": false
+    },
+    {
+        "key": "group_ssl_page_builder",
+        "title": "Page Builder (Pages)",
+        "fields": [
+            {
+                "key": "field_page_builder",
+                "name": "page_builder",
+                "label": "Sections",
+                "type": "flexible_content",
+                "button_label": "Add section",
+                "layouts": {
+                    "layout_page_builder_home_hero": {
+                        "key": "layout_page_builder_home_hero",
+                        "name": "home_hero",
+                        "label": "Home hero",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_home_hero_background_video",
+                                "name": "background_video",
+                                "label": "Background video",
+                                "type": "file",
+                                "instructions": "Optional. MP4 or WebM, plays muted and looped (keep it short and small, ideally under 10 MB). The background image is shown while the video loads and whenever there is no video.",
+                                "return_format": "array",
+                                "library": "all",
+                                "mime_types": "mp4,webm"
+                            },
+                            {
+                                "key": "field_page_builder_home_hero_background_image",
+                                "name": "background_image",
+                                "label": "Background image (also the video fallback)",
+                                "type": "image",
+                                "instructions": "1440 × 820 or larger.",
+                                "return_format": "array",
+                                "preview_size": "medium",
+                                "library": "all",
+                                "mime_types": ""
+                            },
+                            {
+                                "key": "field_page_builder_home_hero_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "text",
+                                "instructions": "e.g. \"We create value\"."
+                            },
+                            {
+                                "key": "field_page_builder_home_hero_title_alt",
+                                "name": "title_alt",
+                                "label": "Animated alternative title",
+                                "type": "text",
+                                "instructions": "Optional. The title animates letter by letter to this text, e.g. \"Beyond Borders\"."
+                            },
+                            {
+                                "key": "field_page_builder_home_hero_intro",
+                                "name": "intro",
+                                "label": "Intro",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_home_hero_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "",
+                                "return_format": "array"
+                            },
+                            {
+                                "key": "field_page_builder_home_hero_scroll_label",
+                                "name": "scroll_label",
+                                "label": "Scroll hint",
+                                "type": "text",
+                                "instructions": "e.g. \"SCROLL DOWN\". Empty = hidden."
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_services_section": {
+                        "key": "layout_page_builder_services_section",
+                        "name": "services_section",
+                        "label": "Services carousel",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_services_section_services",
+                                "name": "services",
+                                "label": "Services",
+                                "type": "relationship",
+                                "instructions": "Which services to show, in this order. Empty = all services (sorted by Order). Place right after the Home hero.",
+                                "post_type": [
+                                    "service"
+                                ],
+                                "filters": [
+                                    "search"
+                                ],
+                                "return_format": "id"
+                            },
+                            {
+                                "key": "field_page_builder_services_section_link_label",
+                                "name": "link_label",
+                                "label": "Card link label",
+                                "type": "text",
+                                "instructions": "e.g. \"Learn more\"."
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_intro_section": {
+                        "key": "layout_page_builder_intro_section",
+                        "name": "intro_section",
+                        "label": "Intro",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_intro_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": "e.g. \"WHO WE ARE\"."
+                            },
+                            {
+                                "key": "field_page_builder_intro_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_intro_section_lead",
+                                "name": "lead",
+                                "label": "Lead (bold paragraph)",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_intro_section_text",
+                                "name": "text",
+                                "label": "Text",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 4,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_intro_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "",
+                                "return_format": "array"
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_counter_section": {
+                        "key": "layout_page_builder_counter_section",
+                        "name": "counter_section",
+                        "label": "Counters (Trusted across borders)",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_counter_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_counter_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_counter_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "",
+                                "return_format": "array"
+                            },
+                            {
+                                "key": "field_page_builder_counter_section_counters",
+                                "name": "counters",
+                                "label": "Counters",
+                                "type": "repeater",
+                                "layout": "table",
+                                "button_label": "Add counter",
+                                "sub_fields": [
+                                    {
+                                        "key": "field_page_builder_counter_section_counters_label",
+                                        "name": "label",
+                                        "label": "Label",
+                                        "type": "text",
+                                        "instructions": "e.g. \"COUNTRIES SERVED\"."
+                                    },
+                                    {
+                                        "key": "field_page_builder_counter_section_counters_value",
+                                        "name": "value",
+                                        "label": "Value",
+                                        "type": "text",
+                                        "instructions": "e.g. \"100\" or \"35K\"."
+                                    },
+                                    {
+                                        "key": "field_page_builder_counter_section_counters_show_plus",
+                                        "name": "show_plus",
+                                        "label": "Show \"+\"",
+                                        "type": "true_false",
+                                        "ui": 1
+                                    }
+                                ]
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_markets_section": {
+                        "key": "layout_page_builder_markets_section",
+                        "name": "markets_section",
+                        "label": "Markets (globe + destinations)",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_markets_section_markets_note",
+                                "name": "markets_note",
+                                "label": "Destinations",
+                                "type": "message",
+                                "message": "The list, the highlighted country borders and the pins on the globe come from Destinations (sorted by Order). Place this section after the Counters section."
+                            },
+                            {
+                                "key": "field_page_builder_markets_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "text",
+                                "instructions": "e.g. \"We connect markets worldwide\"."
+                            },
+                            {
+                                "key": "field_page_builder_markets_section_drag_label",
+                                "name": "drag_label",
+                                "label": "Drag hint",
+                                "type": "text",
+                                "instructions": "e.g. \"Drag\"."
+                            },
+                            {
+                                "key": "field_page_builder_markets_section_legend_road",
+                                "name": "legend_road",
+                                "label": "Legend: road transport",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_markets_section_legend_sea",
+                                "name": "legend_sea",
+                                "label": "Legend: sea & air freight",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_markets_section_legend_liner",
+                                "name": "legend_liner",
+                                "label": "Legend: liner agency",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_markets_section_region_europe",
+                                "name": "region_europe",
+                                "label": "Column heading: Europe",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_markets_section_region_asia",
+                                "name": "region_asia",
+                                "label": "Column heading: Asia & Middle East",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_markets_section_region_africa",
+                                "name": "region_africa",
+                                "label": "Column heading: Africa",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_markets_section_region_americas",
+                                "name": "region_americas",
+                                "label": "Column heading: Americas & Oceania",
+                                "type": "text",
+                                "instructions": ""
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_casestudies_section": {
+                        "key": "layout_page_builder_casestudies_section",
+                        "name": "casestudies_section",
+                        "label": "Customer cases",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_casestudies_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_casestudies_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_casestudies_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "e.g. \"All customer cases\".",
+                                "return_format": "array"
+                            },
+                            {
+                                "key": "field_page_builder_casestudies_section_select_casestudy",
+                                "name": "select_casestudy",
+                                "label": "Customer cases",
+                                "type": "relationship",
+                                "instructions": "Empty = the 6 latest cases.",
+                                "post_type": [
+                                    "case"
+                                ],
+                                "filters": [
+                                    "search"
+                                ],
+                                "return_format": "id"
+                            },
+                            {
+                                "key": "field_page_builder_casestudies_section_read_more_label",
+                                "name": "read_more_label",
+                                "label": "Card button label",
+                                "type": "text",
+                                "instructions": "e.g. \"Read full case\"."
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_industries_section": {
+                        "key": "layout_page_builder_industries_section",
+                        "name": "industries_section",
+                        "label": "Industries",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_industries_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_industries_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_industries_section_intro",
+                                "name": "intro",
+                                "label": "Intro (right column)",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_industries_section_industries",
+                                "name": "industries",
+                                "label": "Industries",
+                                "type": "relationship",
+                                "instructions": "Empty = all industries (sorted by Order).",
+                                "post_type": [
+                                    "industry"
+                                ],
+                                "filters": [
+                                    "search"
+                                ],
+                                "return_format": "id"
+                            },
+                            {
+                                "key": "field_page_builder_industries_section_default_active",
+                                "name": "default_active",
+                                "label": "Selected first",
+                                "type": "number",
+                                "instructions": "1 = the first industry."
+                            },
+                            {
+                                "key": "field_page_builder_industries_section_button_label",
+                                "name": "button_label",
+                                "label": "Button label",
+                                "type": "text",
+                                "instructions": "e.g. \"Learn more\"."
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_contact_finder_section": {
+                        "key": "layout_page_builder_contact_finder_section",
+                        "name": "contact_finder_section",
+                        "label": "Find your contact",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_contact_finder_section_background_image",
+                                "name": "background_image",
+                                "label": "Background image",
+                                "type": "image",
+                                "instructions": "",
+                                "return_format": "array",
+                                "preview_size": "medium",
+                                "library": "all",
+                                "mime_types": ""
+                            },
+                            {
+                                "key": "field_page_builder_contact_finder_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_contact_finder_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_contact_finder_section_text",
+                                "name": "text",
+                                "label": "Text",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_contact_finder_section_panel_title",
+                                "name": "panel_title",
+                                "label": "Panel title",
+                                "type": "text",
+                                "instructions": "e.g. \"Find your contact\"."
+                            },
+                            {
+                                "key": "field_page_builder_contact_finder_section_select_label",
+                                "name": "select_label",
+                                "label": "Dropdown label",
+                                "type": "text",
+                                "instructions": "e.g. \"I need help with\"."
+                            },
+                            {
+                                "key": "field_page_builder_contact_finder_section_services",
+                                "name": "services",
+                                "label": "Dropdown services",
+                                "type": "relationship",
+                                "instructions": "Each option lists the Team Members linked to that service. Empty = all services that have contacts.",
+                                "post_type": [
+                                    "service"
+                                ],
+                                "filters": [
+                                    "search"
+                                ],
+                                "return_format": "id"
+                            },
+                            {
+                                "key": "field_page_builder_contact_finder_section_footer_text",
+                                "name": "footer_text",
+                                "label": "Footer text",
+                                "type": "text",
+                                "instructions": "e.g. \"Not sure who to ask?\"."
+                            },
+                            {
+                                "key": "field_page_builder_contact_finder_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "e.g. \"Meet the whole team\".",
+                                "return_format": "array"
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_insights_section": {
+                        "key": "layout_page_builder_insights_section",
+                        "name": "insights_section",
+                        "label": "Insights (latest posts)",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_insights_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_insights_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_insights_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "e.g. \"View all insights\".",
+                                "return_format": "array"
+                            },
+                            {
+                                "key": "field_page_builder_insights_section_category",
+                                "name": "category",
+                                "label": "Category",
+                                "type": "taxonomy",
+                                "instructions": "Optional: only posts from this category.",
+                                "taxonomy": "category",
+                                "field_type": "select",
+                                "allow_null": 1,
+                                "add_term": 0,
+                                "save_terms": 0,
+                                "load_terms": 0,
+                                "return_format": "id"
+                            },
+                            {
+                                "key": "field_page_builder_insights_section_badge_label",
+                                "name": "badge_label",
+                                "label": "Badge label",
+                                "type": "text",
+                                "instructions": "e.g. \"News\"."
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_hero_section": {
+                        "key": "layout_page_builder_hero_section",
+                        "name": "hero_section",
+                        "label": "Page hero",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_hero_section_background_image",
+                                "name": "background_image",
+                                "label": "Background image",
+                                "type": "image",
+                                "instructions": "Empty = featured image.",
+                                "return_format": "array",
+                                "preview_size": "medium",
+                                "library": "all",
+                                "mime_types": ""
+                            },
+                            {
+                                "key": "field_page_builder_hero_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_hero_section_title",
+                                "name": "title",
+                                "label": "Title (empty = page title)",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_hero_section_intro",
+                                "name": "intro",
+                                "label": "Intro",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_hero_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "",
+                                "return_format": "array"
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_content_section": {
+                        "key": "layout_page_builder_content_section",
+                        "name": "content_section",
+                        "label": "Text content",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_content_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_content_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_content_section_content",
+                                "name": "content",
+                                "label": "Content",
+                                "type": "wysiwyg",
+                                "tabs": "all",
+                                "toolbar": "full",
+                                "media_upload": 1
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    }
+                }
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "page"
+                }
+            ]
+        ],
+        "menu_order": 10,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "active": true,
+        "show_in_rest": 1,
+        "hide_on_screen": [],
+        "description": ""
+    },
+    {
+        "key": "group_ssl_page_builder_case",
+        "title": "Page Builder (Customer Case)",
+        "fields": [
+            {
+                "key": "field_page_builder_case",
+                "name": "page_builder_case",
+                "label": "Sections",
+                "type": "flexible_content",
+                "button_label": "Add section",
+                "layouts": {
+                    "layout_page_builder_case_home_hero": {
+                        "key": "layout_page_builder_case_home_hero",
+                        "name": "home_hero",
+                        "label": "Home hero",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_case_home_hero_background_video",
+                                "name": "background_video",
+                                "label": "Background video",
+                                "type": "file",
+                                "instructions": "Optional. MP4 or WebM, plays muted and looped (keep it short and small, ideally under 10 MB). The background image is shown while the video loads and whenever there is no video.",
+                                "return_format": "array",
+                                "library": "all",
+                                "mime_types": "mp4,webm"
+                            },
+                            {
+                                "key": "field_page_builder_case_home_hero_background_image",
+                                "name": "background_image",
+                                "label": "Background image (also the video fallback)",
+                                "type": "image",
+                                "instructions": "1440 × 820 or larger.",
+                                "return_format": "array",
+                                "preview_size": "medium",
+                                "library": "all",
+                                "mime_types": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_home_hero_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "text",
+                                "instructions": "e.g. \"We create value\"."
+                            },
+                            {
+                                "key": "field_page_builder_case_home_hero_title_alt",
+                                "name": "title_alt",
+                                "label": "Animated alternative title",
+                                "type": "text",
+                                "instructions": "Optional. The title animates letter by letter to this text, e.g. \"Beyond Borders\"."
+                            },
+                            {
+                                "key": "field_page_builder_case_home_hero_intro",
+                                "name": "intro",
+                                "label": "Intro",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_home_hero_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "",
+                                "return_format": "array"
+                            },
+                            {
+                                "key": "field_page_builder_case_home_hero_scroll_label",
+                                "name": "scroll_label",
+                                "label": "Scroll hint",
+                                "type": "text",
+                                "instructions": "e.g. \"SCROLL DOWN\". Empty = hidden."
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_case_services_section": {
+                        "key": "layout_page_builder_case_services_section",
+                        "name": "services_section",
+                        "label": "Services carousel",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_case_services_section_services",
+                                "name": "services",
+                                "label": "Services",
+                                "type": "relationship",
+                                "instructions": "Which services to show, in this order. Empty = all services (sorted by Order). Place right after the Home hero.",
+                                "post_type": [
+                                    "service"
+                                ],
+                                "filters": [
+                                    "search"
+                                ],
+                                "return_format": "id"
+                            },
+                            {
+                                "key": "field_page_builder_case_services_section_link_label",
+                                "name": "link_label",
+                                "label": "Card link label",
+                                "type": "text",
+                                "instructions": "e.g. \"Learn more\"."
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_case_intro_section": {
+                        "key": "layout_page_builder_case_intro_section",
+                        "name": "intro_section",
+                        "label": "Intro",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_case_intro_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": "e.g. \"WHO WE ARE\"."
+                            },
+                            {
+                                "key": "field_page_builder_case_intro_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_intro_section_lead",
+                                "name": "lead",
+                                "label": "Lead (bold paragraph)",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_intro_section_text",
+                                "name": "text",
+                                "label": "Text",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 4,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_intro_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "",
+                                "return_format": "array"
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_case_counter_section": {
+                        "key": "layout_page_builder_case_counter_section",
+                        "name": "counter_section",
+                        "label": "Counters (Trusted across borders)",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_case_counter_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_counter_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_counter_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "",
+                                "return_format": "array"
+                            },
+                            {
+                                "key": "field_page_builder_case_counter_section_counters",
+                                "name": "counters",
+                                "label": "Counters",
+                                "type": "repeater",
+                                "layout": "table",
+                                "button_label": "Add counter",
+                                "sub_fields": [
+                                    {
+                                        "key": "field_page_builder_case_counter_section_counters_label",
+                                        "name": "label",
+                                        "label": "Label",
+                                        "type": "text",
+                                        "instructions": "e.g. \"COUNTRIES SERVED\"."
+                                    },
+                                    {
+                                        "key": "field_page_builder_case_counter_section_counters_value",
+                                        "name": "value",
+                                        "label": "Value",
+                                        "type": "text",
+                                        "instructions": "e.g. \"100\" or \"35K\"."
+                                    },
+                                    {
+                                        "key": "field_page_builder_case_counter_section_counters_show_plus",
+                                        "name": "show_plus",
+                                        "label": "Show \"+\"",
+                                        "type": "true_false",
+                                        "ui": 1
+                                    }
+                                ]
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_case_markets_section": {
+                        "key": "layout_page_builder_case_markets_section",
+                        "name": "markets_section",
+                        "label": "Markets (globe + destinations)",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_case_markets_section_markets_note",
+                                "name": "markets_note",
+                                "label": "Destinations",
+                                "type": "message",
+                                "message": "The list, the highlighted country borders and the pins on the globe come from Destinations (sorted by Order). Place this section after the Counters section."
+                            },
+                            {
+                                "key": "field_page_builder_case_markets_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "text",
+                                "instructions": "e.g. \"We connect markets worldwide\"."
+                            },
+                            {
+                                "key": "field_page_builder_case_markets_section_drag_label",
+                                "name": "drag_label",
+                                "label": "Drag hint",
+                                "type": "text",
+                                "instructions": "e.g. \"Drag\"."
+                            },
+                            {
+                                "key": "field_page_builder_case_markets_section_legend_road",
+                                "name": "legend_road",
+                                "label": "Legend: road transport",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_markets_section_legend_sea",
+                                "name": "legend_sea",
+                                "label": "Legend: sea & air freight",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_markets_section_legend_liner",
+                                "name": "legend_liner",
+                                "label": "Legend: liner agency",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_markets_section_region_europe",
+                                "name": "region_europe",
+                                "label": "Column heading: Europe",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_markets_section_region_asia",
+                                "name": "region_asia",
+                                "label": "Column heading: Asia & Middle East",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_markets_section_region_africa",
+                                "name": "region_africa",
+                                "label": "Column heading: Africa",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_markets_section_region_americas",
+                                "name": "region_americas",
+                                "label": "Column heading: Americas & Oceania",
+                                "type": "text",
+                                "instructions": ""
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_case_casestudies_section": {
+                        "key": "layout_page_builder_case_casestudies_section",
+                        "name": "casestudies_section",
+                        "label": "Customer cases",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_case_casestudies_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_casestudies_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_casestudies_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "e.g. \"All customer cases\".",
+                                "return_format": "array"
+                            },
+                            {
+                                "key": "field_page_builder_case_casestudies_section_select_casestudy",
+                                "name": "select_casestudy",
+                                "label": "Customer cases",
+                                "type": "relationship",
+                                "instructions": "Empty = the 6 latest cases.",
+                                "post_type": [
+                                    "case"
+                                ],
+                                "filters": [
+                                    "search"
+                                ],
+                                "return_format": "id"
+                            },
+                            {
+                                "key": "field_page_builder_case_casestudies_section_read_more_label",
+                                "name": "read_more_label",
+                                "label": "Card button label",
+                                "type": "text",
+                                "instructions": "e.g. \"Read full case\"."
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_case_industries_section": {
+                        "key": "layout_page_builder_case_industries_section",
+                        "name": "industries_section",
+                        "label": "Industries",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_case_industries_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_industries_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_industries_section_intro",
+                                "name": "intro",
+                                "label": "Intro (right column)",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_industries_section_industries",
+                                "name": "industries",
+                                "label": "Industries",
+                                "type": "relationship",
+                                "instructions": "Empty = all industries (sorted by Order).",
+                                "post_type": [
+                                    "industry"
+                                ],
+                                "filters": [
+                                    "search"
+                                ],
+                                "return_format": "id"
+                            },
+                            {
+                                "key": "field_page_builder_case_industries_section_default_active",
+                                "name": "default_active",
+                                "label": "Selected first",
+                                "type": "number",
+                                "instructions": "1 = the first industry."
+                            },
+                            {
+                                "key": "field_page_builder_case_industries_section_button_label",
+                                "name": "button_label",
+                                "label": "Button label",
+                                "type": "text",
+                                "instructions": "e.g. \"Learn more\"."
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_case_contact_finder_section": {
+                        "key": "layout_page_builder_case_contact_finder_section",
+                        "name": "contact_finder_section",
+                        "label": "Find your contact",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_case_contact_finder_section_background_image",
+                                "name": "background_image",
+                                "label": "Background image",
+                                "type": "image",
+                                "instructions": "",
+                                "return_format": "array",
+                                "preview_size": "medium",
+                                "library": "all",
+                                "mime_types": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_contact_finder_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_contact_finder_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_contact_finder_section_text",
+                                "name": "text",
+                                "label": "Text",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_contact_finder_section_panel_title",
+                                "name": "panel_title",
+                                "label": "Panel title",
+                                "type": "text",
+                                "instructions": "e.g. \"Find your contact\"."
+                            },
+                            {
+                                "key": "field_page_builder_case_contact_finder_section_select_label",
+                                "name": "select_label",
+                                "label": "Dropdown label",
+                                "type": "text",
+                                "instructions": "e.g. \"I need help with\"."
+                            },
+                            {
+                                "key": "field_page_builder_case_contact_finder_section_services",
+                                "name": "services",
+                                "label": "Dropdown services",
+                                "type": "relationship",
+                                "instructions": "Each option lists the Team Members linked to that service. Empty = all services that have contacts.",
+                                "post_type": [
+                                    "service"
+                                ],
+                                "filters": [
+                                    "search"
+                                ],
+                                "return_format": "id"
+                            },
+                            {
+                                "key": "field_page_builder_case_contact_finder_section_footer_text",
+                                "name": "footer_text",
+                                "label": "Footer text",
+                                "type": "text",
+                                "instructions": "e.g. \"Not sure who to ask?\"."
+                            },
+                            {
+                                "key": "field_page_builder_case_contact_finder_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "e.g. \"Meet the whole team\".",
+                                "return_format": "array"
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_case_insights_section": {
+                        "key": "layout_page_builder_case_insights_section",
+                        "name": "insights_section",
+                        "label": "Insights (latest posts)",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_case_insights_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_insights_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_insights_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "e.g. \"View all insights\".",
+                                "return_format": "array"
+                            },
+                            {
+                                "key": "field_page_builder_case_insights_section_category",
+                                "name": "category",
+                                "label": "Category",
+                                "type": "taxonomy",
+                                "instructions": "Optional: only posts from this category.",
+                                "taxonomy": "category",
+                                "field_type": "select",
+                                "allow_null": 1,
+                                "add_term": 0,
+                                "save_terms": 0,
+                                "load_terms": 0,
+                                "return_format": "id"
+                            },
+                            {
+                                "key": "field_page_builder_case_insights_section_badge_label",
+                                "name": "badge_label",
+                                "label": "Badge label",
+                                "type": "text",
+                                "instructions": "e.g. \"News\"."
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_case_hero_section": {
+                        "key": "layout_page_builder_case_hero_section",
+                        "name": "hero_section",
+                        "label": "Page hero",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_case_hero_section_background_image",
+                                "name": "background_image",
+                                "label": "Background image",
+                                "type": "image",
+                                "instructions": "Empty = featured image.",
+                                "return_format": "array",
+                                "preview_size": "medium",
+                                "library": "all",
+                                "mime_types": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_hero_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_hero_section_title",
+                                "name": "title",
+                                "label": "Title (empty = page title)",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_hero_section_intro",
+                                "name": "intro",
+                                "label": "Intro",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_hero_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "",
+                                "return_format": "array"
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_case_content_section": {
+                        "key": "layout_page_builder_case_content_section",
+                        "name": "content_section",
+                        "label": "Text content",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_case_content_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_content_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_content_section_content",
+                                "name": "content",
+                                "label": "Content",
+                                "type": "wysiwyg",
+                                "tabs": "all",
+                                "toolbar": "full",
+                                "media_upload": 1
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    }
+                }
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "case"
+                }
+            ]
+        ],
+        "menu_order": 10,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "active": true,
+        "show_in_rest": 1,
+        "hide_on_screen": "",
+        "description": ""
+    },
+    {
+        "key": "group_ssl_page_builder_service",
+        "title": "Page Builder (Service)",
+        "fields": [
+            {
+                "key": "field_page_builder_service",
+                "name": "page_builder_service",
+                "label": "Sections",
+                "type": "flexible_content",
+                "button_label": "Add section",
+                "layouts": {
+                    "layout_page_builder_service_home_hero": {
+                        "key": "layout_page_builder_service_home_hero",
+                        "name": "home_hero",
+                        "label": "Home hero",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_service_home_hero_background_video",
+                                "name": "background_video",
+                                "label": "Background video",
+                                "type": "file",
+                                "instructions": "Optional. MP4 or WebM, plays muted and looped (keep it short and small, ideally under 10 MB). The background image is shown while the video loads and whenever there is no video.",
+                                "return_format": "array",
+                                "library": "all",
+                                "mime_types": "mp4,webm"
+                            },
+                            {
+                                "key": "field_page_builder_service_home_hero_background_image",
+                                "name": "background_image",
+                                "label": "Background image (also the video fallback)",
+                                "type": "image",
+                                "instructions": "1440 × 820 or larger.",
+                                "return_format": "array",
+                                "preview_size": "medium",
+                                "library": "all",
+                                "mime_types": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_home_hero_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "text",
+                                "instructions": "e.g. \"We create value\"."
+                            },
+                            {
+                                "key": "field_page_builder_service_home_hero_title_alt",
+                                "name": "title_alt",
+                                "label": "Animated alternative title",
+                                "type": "text",
+                                "instructions": "Optional. The title animates letter by letter to this text, e.g. \"Beyond Borders\"."
+                            },
+                            {
+                                "key": "field_page_builder_service_home_hero_intro",
+                                "name": "intro",
+                                "label": "Intro",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_home_hero_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "",
+                                "return_format": "array"
+                            },
+                            {
+                                "key": "field_page_builder_service_home_hero_scroll_label",
+                                "name": "scroll_label",
+                                "label": "Scroll hint",
+                                "type": "text",
+                                "instructions": "e.g. \"SCROLL DOWN\". Empty = hidden."
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_service_services_section": {
+                        "key": "layout_page_builder_service_services_section",
+                        "name": "services_section",
+                        "label": "Services carousel",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_service_services_section_services",
+                                "name": "services",
+                                "label": "Services",
+                                "type": "relationship",
+                                "instructions": "Which services to show, in this order. Empty = all services (sorted by Order). Place right after the Home hero.",
+                                "post_type": [
+                                    "service"
+                                ],
+                                "filters": [
+                                    "search"
+                                ],
+                                "return_format": "id"
+                            },
+                            {
+                                "key": "field_page_builder_service_services_section_link_label",
+                                "name": "link_label",
+                                "label": "Card link label",
+                                "type": "text",
+                                "instructions": "e.g. \"Learn more\"."
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_service_intro_section": {
+                        "key": "layout_page_builder_service_intro_section",
+                        "name": "intro_section",
+                        "label": "Intro",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_service_intro_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": "e.g. \"WHO WE ARE\"."
+                            },
+                            {
+                                "key": "field_page_builder_service_intro_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_intro_section_lead",
+                                "name": "lead",
+                                "label": "Lead (bold paragraph)",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_intro_section_text",
+                                "name": "text",
+                                "label": "Text",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 4,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_intro_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "",
+                                "return_format": "array"
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_service_counter_section": {
+                        "key": "layout_page_builder_service_counter_section",
+                        "name": "counter_section",
+                        "label": "Counters (Trusted across borders)",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_service_counter_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_counter_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_counter_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "",
+                                "return_format": "array"
+                            },
+                            {
+                                "key": "field_page_builder_service_counter_section_counters",
+                                "name": "counters",
+                                "label": "Counters",
+                                "type": "repeater",
+                                "layout": "table",
+                                "button_label": "Add counter",
+                                "sub_fields": [
+                                    {
+                                        "key": "field_page_builder_service_counter_section_counters_label",
+                                        "name": "label",
+                                        "label": "Label",
+                                        "type": "text",
+                                        "instructions": "e.g. \"COUNTRIES SERVED\"."
+                                    },
+                                    {
+                                        "key": "field_page_builder_service_counter_section_counters_value",
+                                        "name": "value",
+                                        "label": "Value",
+                                        "type": "text",
+                                        "instructions": "e.g. \"100\" or \"35K\"."
+                                    },
+                                    {
+                                        "key": "field_page_builder_service_counter_section_counters_show_plus",
+                                        "name": "show_plus",
+                                        "label": "Show \"+\"",
+                                        "type": "true_false",
+                                        "ui": 1
+                                    }
+                                ]
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_service_markets_section": {
+                        "key": "layout_page_builder_service_markets_section",
+                        "name": "markets_section",
+                        "label": "Markets (globe + destinations)",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_service_markets_section_markets_note",
+                                "name": "markets_note",
+                                "label": "Destinations",
+                                "type": "message",
+                                "message": "The list, the highlighted country borders and the pins on the globe come from Destinations (sorted by Order). Place this section after the Counters section."
+                            },
+                            {
+                                "key": "field_page_builder_service_markets_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "text",
+                                "instructions": "e.g. \"We connect markets worldwide\"."
+                            },
+                            {
+                                "key": "field_page_builder_service_markets_section_drag_label",
+                                "name": "drag_label",
+                                "label": "Drag hint",
+                                "type": "text",
+                                "instructions": "e.g. \"Drag\"."
+                            },
+                            {
+                                "key": "field_page_builder_service_markets_section_legend_road",
+                                "name": "legend_road",
+                                "label": "Legend: road transport",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_markets_section_legend_sea",
+                                "name": "legend_sea",
+                                "label": "Legend: sea & air freight",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_markets_section_legend_liner",
+                                "name": "legend_liner",
+                                "label": "Legend: liner agency",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_markets_section_region_europe",
+                                "name": "region_europe",
+                                "label": "Column heading: Europe",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_markets_section_region_asia",
+                                "name": "region_asia",
+                                "label": "Column heading: Asia & Middle East",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_markets_section_region_africa",
+                                "name": "region_africa",
+                                "label": "Column heading: Africa",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_markets_section_region_americas",
+                                "name": "region_americas",
+                                "label": "Column heading: Americas & Oceania",
+                                "type": "text",
+                                "instructions": ""
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_service_casestudies_section": {
+                        "key": "layout_page_builder_service_casestudies_section",
+                        "name": "casestudies_section",
+                        "label": "Customer cases",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_service_casestudies_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_casestudies_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_casestudies_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "e.g. \"All customer cases\".",
+                                "return_format": "array"
+                            },
+                            {
+                                "key": "field_page_builder_service_casestudies_section_select_casestudy",
+                                "name": "select_casestudy",
+                                "label": "Customer cases",
+                                "type": "relationship",
+                                "instructions": "Empty = the 6 latest cases.",
+                                "post_type": [
+                                    "case"
+                                ],
+                                "filters": [
+                                    "search"
+                                ],
+                                "return_format": "id"
+                            },
+                            {
+                                "key": "field_page_builder_service_casestudies_section_read_more_label",
+                                "name": "read_more_label",
+                                "label": "Card button label",
+                                "type": "text",
+                                "instructions": "e.g. \"Read full case\"."
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_service_industries_section": {
+                        "key": "layout_page_builder_service_industries_section",
+                        "name": "industries_section",
+                        "label": "Industries",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_service_industries_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_industries_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_industries_section_intro",
+                                "name": "intro",
+                                "label": "Intro (right column)",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_industries_section_industries",
+                                "name": "industries",
+                                "label": "Industries",
+                                "type": "relationship",
+                                "instructions": "Empty = all industries (sorted by Order).",
+                                "post_type": [
+                                    "industry"
+                                ],
+                                "filters": [
+                                    "search"
+                                ],
+                                "return_format": "id"
+                            },
+                            {
+                                "key": "field_page_builder_service_industries_section_default_active",
+                                "name": "default_active",
+                                "label": "Selected first",
+                                "type": "number",
+                                "instructions": "1 = the first industry."
+                            },
+                            {
+                                "key": "field_page_builder_service_industries_section_button_label",
+                                "name": "button_label",
+                                "label": "Button label",
+                                "type": "text",
+                                "instructions": "e.g. \"Learn more\"."
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_service_contact_finder_section": {
+                        "key": "layout_page_builder_service_contact_finder_section",
+                        "name": "contact_finder_section",
+                        "label": "Find your contact",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_service_contact_finder_section_background_image",
+                                "name": "background_image",
+                                "label": "Background image",
+                                "type": "image",
+                                "instructions": "",
+                                "return_format": "array",
+                                "preview_size": "medium",
+                                "library": "all",
+                                "mime_types": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_contact_finder_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_contact_finder_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_contact_finder_section_text",
+                                "name": "text",
+                                "label": "Text",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_contact_finder_section_panel_title",
+                                "name": "panel_title",
+                                "label": "Panel title",
+                                "type": "text",
+                                "instructions": "e.g. \"Find your contact\"."
+                            },
+                            {
+                                "key": "field_page_builder_service_contact_finder_section_select_label",
+                                "name": "select_label",
+                                "label": "Dropdown label",
+                                "type": "text",
+                                "instructions": "e.g. \"I need help with\"."
+                            },
+                            {
+                                "key": "field_page_builder_service_contact_finder_section_services",
+                                "name": "services",
+                                "label": "Dropdown services",
+                                "type": "relationship",
+                                "instructions": "Each option lists the Team Members linked to that service. Empty = all services that have contacts.",
+                                "post_type": [
+                                    "service"
+                                ],
+                                "filters": [
+                                    "search"
+                                ],
+                                "return_format": "id"
+                            },
+                            {
+                                "key": "field_page_builder_service_contact_finder_section_footer_text",
+                                "name": "footer_text",
+                                "label": "Footer text",
+                                "type": "text",
+                                "instructions": "e.g. \"Not sure who to ask?\"."
+                            },
+                            {
+                                "key": "field_page_builder_service_contact_finder_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "e.g. \"Meet the whole team\".",
+                                "return_format": "array"
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_service_insights_section": {
+                        "key": "layout_page_builder_service_insights_section",
+                        "name": "insights_section",
+                        "label": "Insights (latest posts)",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_service_insights_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_insights_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_insights_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "e.g. \"View all insights\".",
+                                "return_format": "array"
+                            },
+                            {
+                                "key": "field_page_builder_service_insights_section_category",
+                                "name": "category",
+                                "label": "Category",
+                                "type": "taxonomy",
+                                "instructions": "Optional: only posts from this category.",
+                                "taxonomy": "category",
+                                "field_type": "select",
+                                "allow_null": 1,
+                                "add_term": 0,
+                                "save_terms": 0,
+                                "load_terms": 0,
+                                "return_format": "id"
+                            },
+                            {
+                                "key": "field_page_builder_service_insights_section_badge_label",
+                                "name": "badge_label",
+                                "label": "Badge label",
+                                "type": "text",
+                                "instructions": "e.g. \"News\"."
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_service_hero_section": {
+                        "key": "layout_page_builder_service_hero_section",
+                        "name": "hero_section",
+                        "label": "Page hero",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_service_hero_section_background_image",
+                                "name": "background_image",
+                                "label": "Background image",
+                                "type": "image",
+                                "instructions": "Empty = featured image.",
+                                "return_format": "array",
+                                "preview_size": "medium",
+                                "library": "all",
+                                "mime_types": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_hero_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_hero_section_title",
+                                "name": "title",
+                                "label": "Title (empty = page title)",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_hero_section_intro",
+                                "name": "intro",
+                                "label": "Intro",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_hero_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "",
+                                "return_format": "array"
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_service_content_section": {
+                        "key": "layout_page_builder_service_content_section",
+                        "name": "content_section",
+                        "label": "Text content",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_service_content_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_content_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_content_section_content",
+                                "name": "content",
+                                "label": "Content",
+                                "type": "wysiwyg",
+                                "tabs": "all",
+                                "toolbar": "full",
+                                "media_upload": 1
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    }
+                }
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "service"
+                }
+            ]
+        ],
+        "menu_order": 10,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "active": true,
+        "show_in_rest": 1,
+        "hide_on_screen": "",
+        "description": ""
+    },
+    {
+        "key": "group_ssl_page_builder_industry",
+        "title": "Page Builder (Industry)",
+        "fields": [
+            {
+                "key": "field_page_builder_industry",
+                "name": "page_builder_industry",
+                "label": "Sections",
+                "type": "flexible_content",
+                "button_label": "Add section",
+                "layouts": {
+                    "layout_page_builder_industry_home_hero": {
+                        "key": "layout_page_builder_industry_home_hero",
+                        "name": "home_hero",
+                        "label": "Home hero",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_industry_home_hero_background_video",
+                                "name": "background_video",
+                                "label": "Background video",
+                                "type": "file",
+                                "instructions": "Optional. MP4 or WebM, plays muted and looped (keep it short and small, ideally under 10 MB). The background image is shown while the video loads and whenever there is no video.",
+                                "return_format": "array",
+                                "library": "all",
+                                "mime_types": "mp4,webm"
+                            },
+                            {
+                                "key": "field_page_builder_industry_home_hero_background_image",
+                                "name": "background_image",
+                                "label": "Background image (also the video fallback)",
+                                "type": "image",
+                                "instructions": "1440 × 820 or larger.",
+                                "return_format": "array",
+                                "preview_size": "medium",
+                                "library": "all",
+                                "mime_types": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_home_hero_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "text",
+                                "instructions": "e.g. \"We create value\"."
+                            },
+                            {
+                                "key": "field_page_builder_industry_home_hero_title_alt",
+                                "name": "title_alt",
+                                "label": "Animated alternative title",
+                                "type": "text",
+                                "instructions": "Optional. The title animates letter by letter to this text, e.g. \"Beyond Borders\"."
+                            },
+                            {
+                                "key": "field_page_builder_industry_home_hero_intro",
+                                "name": "intro",
+                                "label": "Intro",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_home_hero_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "",
+                                "return_format": "array"
+                            },
+                            {
+                                "key": "field_page_builder_industry_home_hero_scroll_label",
+                                "name": "scroll_label",
+                                "label": "Scroll hint",
+                                "type": "text",
+                                "instructions": "e.g. \"SCROLL DOWN\". Empty = hidden."
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_industry_services_section": {
+                        "key": "layout_page_builder_industry_services_section",
+                        "name": "services_section",
+                        "label": "Services carousel",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_industry_services_section_services",
+                                "name": "services",
+                                "label": "Services",
+                                "type": "relationship",
+                                "instructions": "Which services to show, in this order. Empty = all services (sorted by Order). Place right after the Home hero.",
+                                "post_type": [
+                                    "service"
+                                ],
+                                "filters": [
+                                    "search"
+                                ],
+                                "return_format": "id"
+                            },
+                            {
+                                "key": "field_page_builder_industry_services_section_link_label",
+                                "name": "link_label",
+                                "label": "Card link label",
+                                "type": "text",
+                                "instructions": "e.g. \"Learn more\"."
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_industry_intro_section": {
+                        "key": "layout_page_builder_industry_intro_section",
+                        "name": "intro_section",
+                        "label": "Intro",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_industry_intro_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": "e.g. \"WHO WE ARE\"."
+                            },
+                            {
+                                "key": "field_page_builder_industry_intro_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_intro_section_lead",
+                                "name": "lead",
+                                "label": "Lead (bold paragraph)",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_intro_section_text",
+                                "name": "text",
+                                "label": "Text",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 4,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_intro_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "",
+                                "return_format": "array"
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_industry_counter_section": {
+                        "key": "layout_page_builder_industry_counter_section",
+                        "name": "counter_section",
+                        "label": "Counters (Trusted across borders)",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_industry_counter_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_counter_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_counter_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "",
+                                "return_format": "array"
+                            },
+                            {
+                                "key": "field_page_builder_industry_counter_section_counters",
+                                "name": "counters",
+                                "label": "Counters",
+                                "type": "repeater",
+                                "layout": "table",
+                                "button_label": "Add counter",
+                                "sub_fields": [
+                                    {
+                                        "key": "field_page_builder_industry_counter_section_counters_label",
+                                        "name": "label",
+                                        "label": "Label",
+                                        "type": "text",
+                                        "instructions": "e.g. \"COUNTRIES SERVED\"."
+                                    },
+                                    {
+                                        "key": "field_page_builder_industry_counter_section_counters_value",
+                                        "name": "value",
+                                        "label": "Value",
+                                        "type": "text",
+                                        "instructions": "e.g. \"100\" or \"35K\"."
+                                    },
+                                    {
+                                        "key": "field_page_builder_industry_counter_section_counters_show_plus",
+                                        "name": "show_plus",
+                                        "label": "Show \"+\"",
+                                        "type": "true_false",
+                                        "ui": 1
+                                    }
+                                ]
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_industry_markets_section": {
+                        "key": "layout_page_builder_industry_markets_section",
+                        "name": "markets_section",
+                        "label": "Markets (globe + destinations)",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_industry_markets_section_markets_note",
+                                "name": "markets_note",
+                                "label": "Destinations",
+                                "type": "message",
+                                "message": "The list, the highlighted country borders and the pins on the globe come from Destinations (sorted by Order). Place this section after the Counters section."
+                            },
+                            {
+                                "key": "field_page_builder_industry_markets_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "text",
+                                "instructions": "e.g. \"We connect markets worldwide\"."
+                            },
+                            {
+                                "key": "field_page_builder_industry_markets_section_drag_label",
+                                "name": "drag_label",
+                                "label": "Drag hint",
+                                "type": "text",
+                                "instructions": "e.g. \"Drag\"."
+                            },
+                            {
+                                "key": "field_page_builder_industry_markets_section_legend_road",
+                                "name": "legend_road",
+                                "label": "Legend: road transport",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_markets_section_legend_sea",
+                                "name": "legend_sea",
+                                "label": "Legend: sea & air freight",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_markets_section_legend_liner",
+                                "name": "legend_liner",
+                                "label": "Legend: liner agency",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_markets_section_region_europe",
+                                "name": "region_europe",
+                                "label": "Column heading: Europe",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_markets_section_region_asia",
+                                "name": "region_asia",
+                                "label": "Column heading: Asia & Middle East",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_markets_section_region_africa",
+                                "name": "region_africa",
+                                "label": "Column heading: Africa",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_markets_section_region_americas",
+                                "name": "region_americas",
+                                "label": "Column heading: Americas & Oceania",
+                                "type": "text",
+                                "instructions": ""
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_industry_casestudies_section": {
+                        "key": "layout_page_builder_industry_casestudies_section",
+                        "name": "casestudies_section",
+                        "label": "Customer cases",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_industry_casestudies_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_casestudies_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_casestudies_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "e.g. \"All customer cases\".",
+                                "return_format": "array"
+                            },
+                            {
+                                "key": "field_page_builder_industry_casestudies_section_select_casestudy",
+                                "name": "select_casestudy",
+                                "label": "Customer cases",
+                                "type": "relationship",
+                                "instructions": "Empty = the 6 latest cases.",
+                                "post_type": [
+                                    "case"
+                                ],
+                                "filters": [
+                                    "search"
+                                ],
+                                "return_format": "id"
+                            },
+                            {
+                                "key": "field_page_builder_industry_casestudies_section_read_more_label",
+                                "name": "read_more_label",
+                                "label": "Card button label",
+                                "type": "text",
+                                "instructions": "e.g. \"Read full case\"."
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_industry_industries_section": {
+                        "key": "layout_page_builder_industry_industries_section",
+                        "name": "industries_section",
+                        "label": "Industries",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_industry_industries_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_industries_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_industries_section_intro",
+                                "name": "intro",
+                                "label": "Intro (right column)",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_industries_section_industries",
+                                "name": "industries",
+                                "label": "Industries",
+                                "type": "relationship",
+                                "instructions": "Empty = all industries (sorted by Order).",
+                                "post_type": [
+                                    "industry"
+                                ],
+                                "filters": [
+                                    "search"
+                                ],
+                                "return_format": "id"
+                            },
+                            {
+                                "key": "field_page_builder_industry_industries_section_default_active",
+                                "name": "default_active",
+                                "label": "Selected first",
+                                "type": "number",
+                                "instructions": "1 = the first industry."
+                            },
+                            {
+                                "key": "field_page_builder_industry_industries_section_button_label",
+                                "name": "button_label",
+                                "label": "Button label",
+                                "type": "text",
+                                "instructions": "e.g. \"Learn more\"."
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_industry_contact_finder_section": {
+                        "key": "layout_page_builder_industry_contact_finder_section",
+                        "name": "contact_finder_section",
+                        "label": "Find your contact",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_industry_contact_finder_section_background_image",
+                                "name": "background_image",
+                                "label": "Background image",
+                                "type": "image",
+                                "instructions": "",
+                                "return_format": "array",
+                                "preview_size": "medium",
+                                "library": "all",
+                                "mime_types": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_contact_finder_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_contact_finder_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_contact_finder_section_text",
+                                "name": "text",
+                                "label": "Text",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_contact_finder_section_panel_title",
+                                "name": "panel_title",
+                                "label": "Panel title",
+                                "type": "text",
+                                "instructions": "e.g. \"Find your contact\"."
+                            },
+                            {
+                                "key": "field_page_builder_industry_contact_finder_section_select_label",
+                                "name": "select_label",
+                                "label": "Dropdown label",
+                                "type": "text",
+                                "instructions": "e.g. \"I need help with\"."
+                            },
+                            {
+                                "key": "field_page_builder_industry_contact_finder_section_services",
+                                "name": "services",
+                                "label": "Dropdown services",
+                                "type": "relationship",
+                                "instructions": "Each option lists the Team Members linked to that service. Empty = all services that have contacts.",
+                                "post_type": [
+                                    "service"
+                                ],
+                                "filters": [
+                                    "search"
+                                ],
+                                "return_format": "id"
+                            },
+                            {
+                                "key": "field_page_builder_industry_contact_finder_section_footer_text",
+                                "name": "footer_text",
+                                "label": "Footer text",
+                                "type": "text",
+                                "instructions": "e.g. \"Not sure who to ask?\"."
+                            },
+                            {
+                                "key": "field_page_builder_industry_contact_finder_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "e.g. \"Meet the whole team\".",
+                                "return_format": "array"
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_industry_insights_section": {
+                        "key": "layout_page_builder_industry_insights_section",
+                        "name": "insights_section",
+                        "label": "Insights (latest posts)",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_industry_insights_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_insights_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_insights_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "e.g. \"View all insights\".",
+                                "return_format": "array"
+                            },
+                            {
+                                "key": "field_page_builder_industry_insights_section_category",
+                                "name": "category",
+                                "label": "Category",
+                                "type": "taxonomy",
+                                "instructions": "Optional: only posts from this category.",
+                                "taxonomy": "category",
+                                "field_type": "select",
+                                "allow_null": 1,
+                                "add_term": 0,
+                                "save_terms": 0,
+                                "load_terms": 0,
+                                "return_format": "id"
+                            },
+                            {
+                                "key": "field_page_builder_industry_insights_section_badge_label",
+                                "name": "badge_label",
+                                "label": "Badge label",
+                                "type": "text",
+                                "instructions": "e.g. \"News\"."
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_industry_hero_section": {
+                        "key": "layout_page_builder_industry_hero_section",
+                        "name": "hero_section",
+                        "label": "Page hero",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_industry_hero_section_background_image",
+                                "name": "background_image",
+                                "label": "Background image",
+                                "type": "image",
+                                "instructions": "Empty = featured image.",
+                                "return_format": "array",
+                                "preview_size": "medium",
+                                "library": "all",
+                                "mime_types": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_hero_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_hero_section_title",
+                                "name": "title",
+                                "label": "Title (empty = page title)",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_hero_section_intro",
+                                "name": "intro",
+                                "label": "Intro",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_hero_section_button",
+                                "name": "button",
+                                "label": "Button",
+                                "type": "link",
+                                "instructions": "",
+                                "return_format": "array"
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_industry_content_section": {
+                        "key": "layout_page_builder_industry_content_section",
+                        "name": "content_section",
+                        "label": "Text content",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_industry_content_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_content_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_content_section_content",
+                                "name": "content",
+                                "label": "Content",
+                                "type": "wysiwyg",
+                                "tabs": "all",
+                                "toolbar": "full",
+                                "media_upload": 1
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    }
+                }
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "industry"
+                }
+            ]
+        ],
+        "menu_order": 10,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "active": true,
+        "show_in_rest": 1,
+        "hide_on_screen": "",
+        "description": ""
+    },
+    {
+        "key": "group_ssl_case_details",
+        "title": "Customer Case details",
+        "fields": [
+            {
+                "key": "field_case_tags",
+                "name": "tags",
+                "label": "Tags",
+                "type": "text",
+                "instructions": "Comma separated, e.g. \"Sea freight, Liner agency\"."
+            },
+            {
+                "key": "field_case_stat_value",
+                "name": "stat_value",
+                "label": "Key figure",
+                "type": "text",
+                "instructions": "e.g. \"19\"."
+            },
+            {
+                "key": "field_case_stat_label",
+                "name": "stat_label",
+                "label": "Key figure label",
+                "type": "text",
+                "instructions": "e.g. \"days from Karlstad to Port Mellon\"."
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "case"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "active": true,
+        "show_in_rest": 1,
+        "hide_on_screen": "",
+        "description": ""
+    },
+    {
+        "key": "group_ssl_service_details",
+        "title": "Service details",
+        "fields": [
+            {
+                "key": "field_service_icon",
+                "name": "icon",
+                "label": "Icon (SVG)",
+                "type": "image",
+                "instructions": "Recoloured automatically (blue / white).",
+                "return_format": "array",
+                "preview_size": "thumbnail",
+                "library": "all",
+                "mime_types": "svg"
+            },
+            {
+                "key": "field_service_short_description",
+                "name": "short_description",
+                "label": "Short description",
+                "type": "textarea",
+                "instructions": "Text on the homepage card.",
+                "rows": 3,
+                "new_lines": ""
+            },
+            {
+                "key": "field_service_card_image",
+                "name": "card_image",
+                "label": "Card image",
+                "type": "image",
+                "instructions": "Optional. Default: the featured image.",
+                "return_format": "array",
+                "preview_size": "medium",
+                "library": "all",
+                "mime_types": ""
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "service"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "active": true,
+        "show_in_rest": 1,
+        "hide_on_screen": "",
+        "description": ""
+    },
+    {
+        "key": "group_ssl_industry_details",
+        "title": "Industry details",
+        "fields": [
+            {
+                "key": "field_industry_icon",
+                "name": "icon",
+                "label": "Icon (SVG)",
+                "type": "image",
+                "instructions": "Recoloured automatically (blue / white).",
+                "return_format": "array",
+                "preview_size": "thumbnail",
+                "library": "all",
+                "mime_types": "svg"
+            },
+            {
+                "key": "field_industry_short_description",
+                "name": "short_description",
+                "label": "Short description",
+                "type": "textarea",
+                "instructions": "Text in the homepage card. The featured image is the photo.",
+                "rows": 3,
+                "new_lines": ""
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "industry"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "active": true,
+        "show_in_rest": 1,
+        "hide_on_screen": "",
+        "description": ""
+    },
+    {
+        "key": "group_ssl_team_details",
+        "title": "Team member details",
+        "fields": [
+            {
+                "key": "field_team_role",
+                "name": "role",
+                "label": "Role",
+                "type": "text",
+                "instructions": "e.g. \"Road transport specialist\"."
+            },
+            {
+                "key": "field_team_location",
+                "name": "location",
+                "label": "Location",
+                "type": "text",
+                "instructions": "e.g. \"Gothenburg\"."
+            },
+            {
+                "key": "field_team_email",
+                "name": "email",
+                "label": "Email",
+                "type": "email"
+            },
+            {
+                "key": "field_team_contact_link",
+                "name": "contact_link",
+                "label": "Contact link (optional, overrides the email)",
+                "type": "link",
+                "instructions": "",
+                "return_format": "array"
+            },
+            {
+                "key": "field_team_services",
+                "name": "services",
+                "label": "Contact for services",
+                "type": "relationship",
+                "instructions": "Shown under these services in \"Find your contact\".",
+                "post_type": [
+                    "service"
+                ],
+                "filters": [
+                    "search"
+                ],
+                "return_format": "id"
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "team"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "active": true,
+        "show_in_rest": 1,
+        "hide_on_screen": "",
+        "description": ""
+    },
+    {
+        "key": "group_ssl_destination_details",
+        "title": "Destination details",
+        "fields": [
+            {
+                "key": "field_destination_countries",
+                "name": "countries",
+                "label": "Countries",
+                "type": "select",
+                "instructions": "The title is the name shown in the list (e.g. \"Poland\" or \"Central Europe\"). Pick the country, or several for a region. Their real borders are highlighted on the globe and the pin goes in the middle. Leave empty for a list-only entry (e.g. \"Pacific Ocean\").",
+                "choices": {
+                    "AF": "Afghanistan",
+                    "AX": "Åland Islands",
+                    "AL": "Albania",
+                    "DZ": "Algeria",
+                    "AS": "American Samoa",
+                    "AD": "Andorra",
+                    "AO": "Angola",
+                    "AI": "Anguilla",
+                    "AQ": "Antarctica",
+                    "AG": "Antigua and Barbuda",
+                    "AR": "Argentina",
+                    "AM": "Armenia",
+                    "AW": "Aruba",
+                    "AU": "Australia",
+                    "AT": "Austria",
+                    "AZ": "Azerbaijan",
+                    "BS": "Bahamas",
+                    "BH": "Bahrain",
+                    "BD": "Bangladesh",
+                    "BB": "Barbados",
+                    "BY": "Belarus",
+                    "BE": "Belgium",
+                    "BZ": "Belize",
+                    "BJ": "Benin",
+                    "BM": "Bermuda",
+                    "BT": "Bhutan",
+                    "BO": "Bolivia",
+                    "BQ": "Bonaire, Sint Eustatius and Saba",
+                    "BA": "Bosnia and Herzegovina",
+                    "BW": "Botswana",
+                    "BV": "Bouvet Island",
+                    "BR": "Brazil",
+                    "IO": "British Indian Ocean Territory",
+                    "BN": "Brunei Darussalam",
+                    "BG": "Bulgaria",
+                    "BF": "Burkina Faso",
+                    "BI": "Burundi",
+                    "KH": "Cambodia",
+                    "CM": "Cameroon",
+                    "CA": "Canada",
+                    "CV": "Cape Verde",
+                    "KY": "Cayman Islands",
+                    "CF": "Central African Republic",
+                    "TD": "Chad",
+                    "CL": "Chile",
+                    "CX": "Christmas Island",
+                    "CC": "Cocos (Keeling) Islands",
+                    "CO": "Colombia",
+                    "KM": "Comoros",
+                    "CK": "Cook Islands",
+                    "CR": "Costa Rica",
+                    "CI": "Cote d'Ivoire",
+                    "HR": "Croatia",
+                    "CU": "Cuba",
+                    "CW": "Curaçao",
+                    "CY": "Cyprus",
+                    "CZ": "Czech Republic",
+                    "CD": "Democratic Republic of the Congo",
+                    "DK": "Denmark",
+                    "DJ": "Djibouti",
+                    "DM": "Dominica",
+                    "DO": "Dominican Republic",
+                    "EC": "Ecuador",
+                    "EG": "Egypt",
+                    "SV": "El Salvador",
+                    "GQ": "Equatorial Guinea",
+                    "ER": "Eritrea",
+                    "EE": "Estonia",
+                    "SZ": "Eswatini",
+                    "ET": "Ethiopia",
+                    "FK": "Falkland Islands (Malvinas)",
+                    "FO": "Faroe Islands",
+                    "FJ": "Fiji",
+                    "FI": "Finland",
+                    "FR": "France",
+                    "GF": "French Guiana",
+                    "PF": "French Polynesia",
+                    "TF": "French Southern Territories",
+                    "GA": "Gabon",
+                    "GE": "Georgia",
+                    "DE": "Germany",
+                    "GH": "Ghana",
+                    "GI": "Gibraltar",
+                    "GR": "Greece",
+                    "GL": "Greenland",
+                    "GD": "Grenada",
+                    "GP": "Guadeloupe",
+                    "GU": "Guam",
+                    "GT": "Guatemala",
+                    "GG": "Guernsey",
+                    "GN": "Guinea",
+                    "GW": "Guinea-Bissau",
+                    "GY": "Guyana",
+                    "HT": "Haiti",
+                    "HM": "Heard Island and McDonald Islands",
+                    "VA": "Holy See (Vatican City State)",
+                    "HN": "Honduras",
+                    "HK": "Hong Kong",
+                    "HU": "Hungary",
+                    "IS": "Iceland",
+                    "IN": "India",
+                    "ID": "Indonesia",
+                    "IQ": "Iraq",
+                    "IE": "Ireland",
+                    "IR": "Islamic Republic of Iran",
+                    "IM": "Isle of Man",
+                    "IL": "Israel",
+                    "IT": "Italy",
+                    "JM": "Jamaica",
+                    "JP": "Japan",
+                    "JE": "Jersey",
+                    "JO": "Jordan",
+                    "KZ": "Kazakhstan",
+                    "KE": "Kenya",
+                    "KI": "Kiribati",
+                    "XK": "Kosovo",
+                    "KW": "Kuwait",
+                    "KG": "Kyrgyzstan",
+                    "LA": "Lao People's Democratic Republic",
+                    "LV": "Latvia",
+                    "LB": "Lebanon",
+                    "LS": "Lesotho",
+                    "LR": "Liberia",
+                    "LY": "Libya",
+                    "LI": "Liechtenstein",
+                    "LT": "Lithuania",
+                    "LU": "Luxembourg",
+                    "MO": "Macao",
+                    "MG": "Madagascar",
+                    "MW": "Malawi",
+                    "MY": "Malaysia",
+                    "MV": "Maldives",
+                    "ML": "Mali",
+                    "MT": "Malta",
+                    "MH": "Marshall Islands",
+                    "MQ": "Martinique",
+                    "MR": "Mauritania",
+                    "MU": "Mauritius",
+                    "YT": "Mayotte",
+                    "MX": "Mexico",
+                    "FM": "Micronesia, Federated States of",
+                    "MD": "Moldova, Republic of",
+                    "MC": "Monaco",
+                    "MN": "Mongolia",
+                    "ME": "Montenegro",
+                    "MS": "Montserrat",
+                    "MA": "Morocco",
+                    "MZ": "Mozambique",
+                    "MM": "Myanmar",
+                    "NA": "Namibia",
+                    "NR": "Nauru",
+                    "NP": "Nepal",
+                    "NL": "Netherlands",
+                    "NC": "New Caledonia",
+                    "NZ": "New Zealand",
+                    "NI": "Nicaragua",
+                    "NE": "Niger",
+                    "NG": "Nigeria",
+                    "NU": "Niue",
+                    "NF": "Norfolk Island",
+                    "KP": "North Korea",
+                    "MP": "Northern Mariana Islands",
+                    "NO": "Norway",
+                    "OM": "Oman",
+                    "PK": "Pakistan",
+                    "PW": "Palau",
+                    "PA": "Panama",
+                    "PG": "Papua New Guinea",
+                    "PY": "Paraguay",
+                    "CN": "People's Republic of China",
+                    "PE": "Peru",
+                    "PH": "Philippines",
+                    "PN": "Pitcairn",
+                    "PL": "Poland",
+                    "PT": "Portugal",
+                    "PR": "Puerto Rico",
+                    "QA": "Qatar",
+                    "CG": "Republic of the Congo",
+                    "GM": "Republic of The Gambia",
+                    "RE": "Reunion",
+                    "RO": "Romania",
+                    "RU": "Russian Federation",
+                    "RW": "Rwanda",
+                    "BL": "Saint Barthélemy",
+                    "SH": "Saint Helena",
+                    "KN": "Saint Kitts and Nevis",
+                    "LC": "Saint Lucia",
+                    "MF": "Saint Martin (French part)",
+                    "PM": "Saint Pierre and Miquelon",
+                    "VC": "Saint Vincent and the Grenadines",
+                    "WS": "Samoa",
+                    "SM": "San Marino",
+                    "ST": "Sao Tome and Principe",
+                    "SA": "Saudi Arabia",
+                    "SN": "Senegal",
+                    "RS": "Serbia",
+                    "SC": "Seychelles",
+                    "SL": "Sierra Leone",
+                    "SG": "Singapore",
+                    "SX": "Sint Maarten (Dutch part)",
+                    "SK": "Slovakia",
+                    "SI": "Slovenia",
+                    "SB": "Solomon Islands",
+                    "SO": "Somalia",
+                    "ZA": "South Africa",
+                    "GS": "South Georgia and the South Sandwich Islands",
+                    "KR": "South Korea",
+                    "SS": "South Sudan",
+                    "ES": "Spain",
+                    "LK": "Sri Lanka",
+                    "PS": "State of Palestine",
+                    "SD": "Sudan",
+                    "SR": "Suriname",
+                    "SJ": "Svalbard and Jan Mayen",
+                    "SE": "Sweden",
+                    "CH": "Switzerland",
+                    "SY": "Syrian Arab Republic",
+                    "TW": "Taiwan, Province of China",
+                    "TJ": "Tajikistan",
+                    "TH": "Thailand",
+                    "MK": "The Republic of North Macedonia",
+                    "TL": "Timor-Leste",
+                    "TG": "Togo",
+                    "TK": "Tokelau",
+                    "TO": "Tonga",
+                    "TT": "Trinidad and Tobago",
+                    "TN": "Tunisia",
+                    "TR": "Türkiye",
+                    "TM": "Turkmenistan",
+                    "TC": "Turks and Caicos Islands",
+                    "TV": "Tuvalu",
+                    "UG": "Uganda",
+                    "UA": "Ukraine",
+                    "AE": "United Arab Emirates",
+                    "GB": "United Kingdom",
+                    "TZ": "United Republic of Tanzania",
+                    "UM": "United States Minor Outlying Islands",
+                    "US": "United States of America",
+                    "UY": "Uruguay",
+                    "UZ": "Uzbekistan",
+                    "VU": "Vanuatu",
+                    "VE": "Venezuela",
+                    "VN": "Vietnam",
+                    "VG": "Virgin Islands, British",
+                    "VI": "Virgin Islands, U.S.",
+                    "WF": "Wallis and Futuna",
+                    "EH": "Western Sahara",
+                    "YE": "Yemen",
+                    "ZM": "Zambia",
+                    "ZW": "Zimbabwe"
+                },
+                "multiple": 1,
+                "ui": 1,
+                "ajax": 0,
+                "allow_null": 1,
+                "return_format": "value"
+            },
+            {
+                "key": "field_destination_type",
+                "name": "type",
+                "label": "Service type (colour on the globe)",
+                "type": "select",
+                "choices": {
+                    "road": "Road transport",
+                    "sea": "Sea & air freight",
+                    "liner": "Liner agency"
+                },
+                "default_value": "road",
+                "return_format": "value",
+                "ui": 0
+            },
+            {
+                "key": "field_destination_region",
+                "name": "region",
+                "label": "List column",
+                "type": "select",
+                "choices": {
+                    "auto": "Automatic (from the countries' continent)",
+                    "europe": "Europe",
+                    "asia": "Asia & Middle East",
+                    "africa": "Africa",
+                    "americas": "Americas & Oceania"
+                },
+                "default_value": "auto",
+                "return_format": "value",
+                "ui": 0
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "destination"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "active": true,
+        "show_in_rest": 1,
+        "hide_on_screen": "",
+        "description": ""
+    },
+    {
+        "key": "group_ssl_post_details",
+        "title": "Post details",
+        "fields": [
+            {
+                "key": "field_post_location",
+                "name": "location",
+                "label": "Location",
+                "type": "text",
+                "instructions": "Shown after the category on insight cards, e.g. \"Gothenburg\"."
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "post"
+                }
+            ]
+        ],
+        "menu_order": 20,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "active": true,
+        "show_in_rest": 1,
+        "hide_on_screen": "",
+        "description": ""
+    },
+    {
+        "key": "group_ssl_header",
+        "title": "Header",
+        "fields": [
+            {
+                "key": "field_header_logo",
+                "name": "logo",
+                "label": "Logo",
+                "type": "image",
+                "instructions": "",
+                "return_format": "array",
+                "preview_size": "medium",
+                "library": "all",
+                "mime_types": ""
+            },
+            {
+                "key": "field_header_header_menu",
+                "name": "header_menu",
+                "label": "Menu",
+                "type": "select",
+                "instructions": "Choose a menu from Appearance → Menus. Sub-items become the dropdowns.",
+                "choices": [],
+                "allow_null": 1,
+                "ui": 0,
+                "return_format": "value"
+            },
+            {
+                "key": "field_header_header_contact_button",
+                "name": "header_contact_button",
+                "label": "Contact button (black, inside the menu bar)",
+                "type": "group",
+                "layout": "block",
+                "sub_fields": [
+                    {
+                        "key": "field_header_header_contact_button_title",
+                        "name": "title",
+                        "label": "Button text",
+                        "type": "text",
+                        "placeholder": "Contact expert",
+                        "wrapper": {
+                            "width": "40"
+                        }
+                    },
+                    {
+                        "key": "field_header_header_contact_button_link",
+                        "name": "link",
+                        "label": "Link",
+                        "type": "link",
+                        "return_format": "array",
+                        "wrapper": {
+                            "width": "60"
+                        }
+                    }
+                ]
+            },
+            {
+                "key": "field_header_header_quote_button",
+                "name": "header_quote_button",
+                "label": "Get in touch button (blue)",
+                "type": "group",
+                "layout": "block",
+                "sub_fields": [
+                    {
+                        "key": "field_header_header_quote_button_title",
+                        "name": "title",
+                        "label": "Button text",
+                        "type": "text",
+                        "placeholder": "Get a quote",
+                        "wrapper": {
+                            "width": "40"
+                        }
+                    },
+                    {
+                        "key": "field_header_header_quote_button_link",
+                        "name": "link",
+                        "label": "Link",
+                        "type": "link",
+                        "return_format": "array",
+                        "wrapper": {
+                            "width": "60"
+                        }
+                    }
+                ]
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "options_page",
+                    "operator": "==",
+                    "value": "theme-options"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "active": true,
+        "show_in_rest": 1,
+        "hide_on_screen": "",
+        "description": ""
+    },
+    {
+        "key": "group_ssl_footer",
+        "title": "Footer",
+        "fields": [
+            {
+                "key": "field_footer_footer_cta_heading",
+                "name": "footer_cta_heading",
+                "label": "Call to action heading",
+                "type": "textarea",
+                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                "rows": 2,
+                "new_lines": ""
+            },
+            {
+                "key": "field_footer_footer_cta_text",
+                "name": "footer_cta_text",
+                "label": "Call to action text",
+                "type": "textarea",
+                "instructions": "",
+                "rows": 3,
+                "new_lines": ""
+            },
+            {
+                "key": "field_footer_footer_cta_secondary",
+                "name": "footer_cta_secondary",
+                "label": "Call to action: black button",
+                "type": "group",
+                "layout": "block",
+                "sub_fields": [
+                    {
+                        "key": "field_footer_footer_cta_secondary_title",
+                        "name": "title",
+                        "label": "Button text",
+                        "type": "text",
+                        "placeholder": "Contact a specialist",
+                        "wrapper": {
+                            "width": "40"
+                        }
+                    },
+                    {
+                        "key": "field_footer_footer_cta_secondary_link",
+                        "name": "link",
+                        "label": "Link",
+                        "type": "link",
+                        "return_format": "array",
+                        "wrapper": {
+                            "width": "60"
+                        }
+                    }
+                ]
+            },
+            {
+                "key": "field_footer_footer_cta_primary",
+                "name": "footer_cta_primary",
+                "label": "Call to action: blue button",
+                "type": "group",
+                "layout": "block",
+                "sub_fields": [
+                    {
+                        "key": "field_footer_footer_cta_primary_title",
+                        "name": "title",
+                        "label": "Button text",
+                        "type": "text",
+                        "placeholder": "Get a quote",
+                        "wrapper": {
+                            "width": "40"
+                        }
+                    },
+                    {
+                        "key": "field_footer_footer_cta_primary_link",
+                        "name": "link",
+                        "label": "Link",
+                        "type": "link",
+                        "return_format": "array",
+                        "wrapper": {
+                            "width": "60"
+                        }
+                    }
+                ]
+            },
+            {
+                "key": "field_footer_footer_background",
+                "name": "footer_background",
+                "label": "Background photo",
+                "type": "image",
+                "instructions": "",
+                "return_format": "array",
+                "preview_size": "medium",
+                "library": "all",
+                "mime_types": ""
+            },
+            {
+                "key": "field_footer_footer_note",
+                "name": "footer_note",
+                "label": "Note above the phone number",
+                "type": "text",
+                "instructions": "e.g. \"Call the port agency 24/7 on +46 703 26 50 61.\""
+            },
+            {
+                "key": "field_footer_footer_phone",
+                "name": "footer_phone",
+                "label": "Phone number",
+                "type": "text",
+                "instructions": ""
+            },
+            {
+                "key": "field_footer_footer_contacts_button",
+                "name": "footer_contacts_button",
+                "label": "Contacts button",
+                "type": "group",
+                "layout": "block",
+                "sub_fields": [
+                    {
+                        "key": "field_footer_footer_contacts_button_title",
+                        "name": "title",
+                        "label": "Button text",
+                        "type": "text",
+                        "placeholder": "All contacts & offices",
+                        "wrapper": {
+                            "width": "40"
+                        }
+                    },
+                    {
+                        "key": "field_footer_footer_contacts_button_link",
+                        "name": "link",
+                        "label": "Link",
+                        "type": "link",
+                        "return_format": "array",
+                        "wrapper": {
+                            "width": "60"
+                        }
+                    }
+                ]
+            },
+            {
+                "key": "field_footer_footer_columns",
+                "name": "footer_columns",
+                "label": "Menu columns",
+                "type": "repeater",
+                "layout": "block",
+                "button_label": "Add column",
+                "sub_fields": [
+                    {
+                        "key": "field_footer_footer_columns_heading",
+                        "name": "heading",
+                        "label": "Heading",
+                        "type": "text",
+                        "instructions": "e.g. \"Our solutions\"."
+                    },
+                    {
+                        "key": "field_footer_footer_columns_links",
+                        "name": "links",
+                        "label": "Links",
+                        "type": "repeater",
+                        "layout": "table",
+                        "button_label": "Add link",
+                        "sub_fields": [
+                            {
+                                "key": "field_footer_footer_columns_links_link",
+                                "name": "link",
+                                "label": "Link",
+                                "type": "link",
+                                "instructions": "",
+                                "return_format": "array"
+                            }
+                        ]
+                    },
+                    {
+                        "key": "field_footer_footer_columns_more_link",
+                        "name": "more_link",
+                        "label": "Arrow link at the bottom (optional)",
+                        "type": "link",
+                        "instructions": "e.g. \"All solutions\".",
+                        "return_format": "array"
+                    }
+                ]
+            },
+            {
+                "key": "field_footer_head_office_title",
+                "name": "head_office_title",
+                "label": "Head office heading",
+                "type": "text",
+                "instructions": ""
+            },
+            {
+                "key": "field_footer_head_office_address",
+                "name": "head_office_address",
+                "label": "Head office address",
+                "type": "textarea",
+                "instructions": "",
+                "rows": 3,
+                "new_lines": ""
+            },
+            {
+                "key": "field_footer_social_title",
+                "name": "social_title",
+                "label": "Social links heading",
+                "type": "text",
+                "instructions": "e.g. \"Follow us on\"."
+            },
+            {
+                "key": "field_footer_social_links",
+                "name": "social_links",
+                "label": "Social links",
+                "type": "repeater",
+                "layout": "table",
+                "button_label": "Add social link",
+                "sub_fields": [
+                    {
+                        "key": "field_footer_social_links_title",
+                        "name": "title",
+                        "label": "Title",
+                        "type": "text",
+                        "instructions": "e.g. \"LinkedIn\" (used as the label; shown when there is no icon)."
+                    },
+                    {
+                        "key": "field_footer_social_links_icon",
+                        "name": "icon",
+                        "label": "Icon",
+                        "type": "image",
+                        "instructions": "SVG or PNG, about 24 × 24.",
+                        "return_format": "array",
+                        "preview_size": "medium",
+                        "library": "all",
+                        "mime_types": ""
+                    },
+                    {
+                        "key": "field_footer_social_links_url",
+                        "name": "url",
+                        "label": "URL",
+                        "type": "url"
+                    }
+                ]
+            },
+            {
+                "key": "field_footer_footer_wordmark",
+                "name": "footer_wordmark",
+                "label": "Large wordmark above the bottom bar",
+                "type": "image",
+                "instructions": "Transparent PNG or SVG, about 1400 × 240 (the faded \"scandinavian\" logo in the design).",
+                "return_format": "array",
+                "preview_size": "medium",
+                "library": "all",
+                "mime_types": ""
+            },
+            {
+                "key": "field_footer_copyright",
+                "name": "copyright",
+                "label": "Copyright line",
+                "type": "text",
+                "instructions": ""
+            },
+            {
+                "key": "field_footer_legal_links",
+                "name": "legal_links",
+                "label": "Legal links",
+                "type": "repeater",
+                "layout": "table",
+                "button_label": "Add legal link",
+                "sub_fields": [
+                    {
+                        "key": "field_footer_legal_links_title",
+                        "name": "title",
+                        "label": "Title",
+                        "type": "text",
+                        "instructions": "e.g. \"Privacy Policy\"."
+                    },
+                    {
+                        "key": "field_footer_legal_links_link",
+                        "name": "link",
+                        "label": "Link",
+                        "type": "link",
+                        "instructions": "",
+                        "return_format": "array"
+                    }
+                ]
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "options_page",
+                    "operator": "==",
+                    "value": "theme-options"
+                }
+            ]
+        ],
+        "menu_order": 10,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "active": true,
+        "show_in_rest": 1,
+        "hide_on_screen": "",
+        "description": ""
+    }
+]
