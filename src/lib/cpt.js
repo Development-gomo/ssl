@@ -11,7 +11,7 @@ export const CPT = {
   service: { rest: "services", path: "/solutions", builder: "page_builder_service" },
   industry: { rest: "industries", path: "/industries", builder: "page_builder_industry" },
   team: { rest: "team", path: null, builder: null },
-  destination: { rest: "destinations", path: null, builder: null },
+  destination: { rest: "destinations", path: "/destinations", builder: "page_builder_destination" },
 };
 
 /** Flexible Content field on regular pages. */

@@ -14,7 +14,7 @@ SSL Site/                              Next.js app at the root (deploy this fold
 ├── src/app/[lang]/                    All routes, once per language
 │   ├── page.jsx                           Home (front page's page_builder)
 │   ├── [...uri]/page.jsx                  WordPress pages (page_builder or classic content)
-│   ├── solutions|industries|customer-cases/[slug]/   CPT single pages
+│   ├── solutions|industries|customer-cases|destinations/[slug]/   CPT single pages
 │   └── blog/, category/, search/          Posts
 ├── src/app/api/                       contact (CF7 submit) · revalidate (WordPress webhook)
 ├── src/components/

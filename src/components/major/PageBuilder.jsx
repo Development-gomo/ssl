@@ -1,6 +1,6 @@
 // src/components/major/PageBuilder.jsx
 // Renders an ACF Flexible Content field: pages use `page_builder`, CPTs their own field
-// (CaseBuilder, ServiceBuilder, IndustryBuilder). Each row's layout name picks a section,
+// (CaseBuilder, ServiceBuilder, IndustryBuilder, DestinationBuilder). Each row's layout name picks a section,
 // which gets the row as `data` (plus _layout, _prev, _next) — same convention as caspeco.
 import { Fragment } from "react";
 import { rewriteAcfLinks } from "@/lib/wordpress";

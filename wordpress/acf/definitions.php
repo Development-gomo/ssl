@@ -10,7 +10,7 @@
  * - Custom post types: case, service, industry, team, destination
  * - ACF field groups (registered in code, not editable in the ACF screens):
  *   CPT detail fields, Post "location", the page builders
- *   (page_builder, page_builder_case, page_builder_service, page_builder_industry)
+ *   (page_builder, page_builder_case, page_builder_service, page_builder_industry, page_builder_destination)
  * - ACF options page "Site Settings" (header + footer)
  * Field names must match the frontend (frontend/SECTIONS.md). Requires ACF Pro.
  * After uploading: Settings -> Permalinks -> Save.
@@ -64,6 +64,13 @@ function ssl_hc_register_post_types() {
 			'icon'     => 'dashicons-building',
 			'supports' => array( 'title', 'editor', 'excerpt', 'thumbnail', 'page-attributes', 'revisions' ),
 		),
+		'destination' => array(
+			'labels'   => ssl_hc_labels( 'Destination', 'Destinations' ),
+			'rest'     => 'destinations',
+			'slug'     => 'destinations',
+			'icon'     => 'dashicons-location-alt',
+			'supports' => array( 'title', 'editor', 'excerpt', 'thumbnail', 'page-attributes', 'revisions' ),
+		),
 	);
 
 	foreach ( $with_pages as $type => $cpt ) {
@@ -94,12 +101,6 @@ function ssl_hc_register_post_types() {
 			'rest'     => 'team',
 			'icon'     => 'dashicons-groups',
 			'supports' => array( 'title', 'thumbnail', 'page-attributes' ),
-		),
-		'destination' => array(
-			'labels'   => ssl_hc_labels( 'Destination', 'Destinations' ),
-			'rest'     => 'destinations',
-			'icon'     => 'dashicons-location-alt',
-			'supports' => array( 'title', 'page-attributes' ),
 		),
 	);
 
@@ -572,6 +573,7 @@ function ssl_hc_register_field_groups() {
 	acf_add_local_field_group( ssl_hc_group( 'ssl_page_builder_case', 'Page Builder (Customer Case)', array( ssl_hc_builder_field( 'page_builder_case', 'Sections' ) ), ssl_hc_on_post_type( 'case' ), 10 ) );
 	acf_add_local_field_group( ssl_hc_group( 'ssl_page_builder_service', 'Page Builder (Service)', array( ssl_hc_builder_field( 'page_builder_service', 'Sections' ) ), ssl_hc_on_post_type( 'service' ), 10 ) );
 	acf_add_local_field_group( ssl_hc_group( 'ssl_page_builder_industry', 'Page Builder (Industry)', array( ssl_hc_builder_field( 'page_builder_industry', 'Sections' ) ), ssl_hc_on_post_type( 'industry' ), 10 ) );
+	acf_add_local_field_group( ssl_hc_group( 'ssl_page_builder_destination', 'Page Builder (Destination)', array( ssl_hc_builder_field( 'page_builder_destination', 'Sections' ) ), ssl_hc_on_post_type( 'destination' ), 10 ) );
 
 	/* --- CPT details -------------------------------------------------- */
 
@@ -639,7 +641,7 @@ function ssl_hc_register_field_groups() {
 					'countries',
 					'Countries',
 					array(
-						'instructions'  => __( 'The title is the name shown in the list (e.g. "Poland" or "Central Europe"). Pick the country, or several for a region. Their real borders are highlighted on the globe and the pin goes in the middle. Leave empty for a list-only entry (e.g. "Pacific Ocean").', 'ssl' ),
+						'instructions'  => __( 'The title is the name shown in the list (e.g. "Poland" or "Central Europe"). Pick the country, or several for a region. Their real borders are highlighted on the globe and the pin goes in the middle. With no countries, set the pin position below (e.g. "Pacific Ocean"), or leave both empty for a list-only entry.', 'ssl' ),
 						'choices'       => ssl_hc_country_choices(),
 						'multiple'      => 1,
 						'ui'            => 1,
@@ -648,6 +650,32 @@ function ssl_hc_register_field_groups() {
 						'return_format' => 'value',
 					)
 				),
+				ssl_hc_field(
+					'destination',
+					'number',
+					'pin_lat',
+					'Pin latitude (optional)',
+					array(
+						'instructions' => __( 'Leave empty to put the pin in the middle of the countries. Needed only for entries without countries (e.g. Pacific Ocean: 0 / -150). North and East are positive.', 'ssl' ),
+						'min'          => -90,
+						'max'          => 90,
+						'step'         => 'any',
+						'wrapper'      => array( 'width' => '50' ),
+					)
+				),
+				ssl_hc_field(
+					'destination',
+					'number',
+					'pin_lng',
+					'Pin longitude (optional)',
+					array(
+						'min'     => -180,
+						'max'     => 180,
+						'step'    => 'any',
+						'wrapper' => array( 'width' => '50' ),
+					)
+				),
+				ssl_hc_textarea( 'destination', 'short_description', 'Short description', 'Intro on the destination page when its page builder is empty.' ),
 				ssl_hc_select( 'destination', 'type', 'Service type (colour on the globe)', $type_choices, 'road' ),
 				ssl_hc_select(
 					'destination',

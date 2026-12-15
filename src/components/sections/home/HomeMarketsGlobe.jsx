@@ -1,5 +1,7 @@
 "use client";
 // Globe with real country borders (WorldGlobe), legend and the glass destination panel.
+import { useState } from "react";
+import SmartLink from "@/components/ui/SmartLink";
 import WorldGlobe from "./WorldGlobe";
 
 const DOT = { road: "bg-ssl-blue", sea: "bg-ssl-sky", liner: "bg-[url(/figma/dot-liner.png)] bg-contain bg-center bg-no-repeat" };
@@ -9,14 +11,19 @@ function Dot({ type = "road", size = 10 }) {
 }
 
 export default function HomeMarketsGlobe({ title, destinations, dragLabel, legend, columns, afterCounter }) {
+  // Destination under the pointer, in the list or on the globe: { id, from: "list" | "globe" }.
+  const [active, setActive] = useState(null);
+  const onActive = (id, from) => setActive(id == null ? null : { id, from });
+  const onGlobe = new Set(destinations.map((d) => d.id));
 
   return (
     <section className={`relative bg-ssl-bg pb-20 lg:pb-[140px] ${afterCounter ? "lg:-mt-[201px]" : ""}`}>
       {/* Stage = the 1440px Figma frame: max 1440px, centred, scales down below that.
-          Legend at 677/1440 and panel at 730/1440 of the frame width. */}
-      <div className="relative mx-auto max-w-[1440px] pt-[47.0139%]">
+          Legend at 677/1440 and panel at 730/1440 of the frame width (capped at 677px: a % padding
+          is measured on the full window width, which would push the panel down on wide screens). */}
+      <div className="relative mx-auto max-w-[1440px] pt-[min(47.0139%,677px)]">
         <div className="absolute inset-x-0 top-0 aspect-[1440/1229] [clip-path:inset(0_-100vw)]">
-          <WorldGlobe destinations={destinations} />
+          <WorldGlobe destinations={destinations} active={active} onActive={onActive} />
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/figma/glow-1.svg" alt="" aria-hidden="true" className="pointer-events-none absolute top-[53.7%] left-[22.92%] h-[30.92%] w-[41.67%] max-w-none" />
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -48,7 +55,9 @@ export default function HomeMarketsGlobe({ title, destinations, dragLabel, legen
         <div className="web-width relative mt-4">
           <div className="rounded-[20px] border-[1.5px] border-white bg-white/50 px-6 py-7 shadow-glass backdrop-blur-[20px] md:px-[46px] md:pt-[42px] md:pb-12">
             {title && <h2 className="m-0 text-display text-black">{title}</h2>}
-            <div className="mt-[34px] grid grid-cols-1 gap-6 gap-y-8 md:grid-cols-2 lg:grid-cols-4">
+            {/* Figma: 4 columns on a 300px step with no gap; the last column (Africa / Americas)
+                never gets narrower than its longest name, so "Caribbean & Central America" stays on one line. */}
+            <div className="mt-[34px] grid grid-cols-1 gap-6 gap-y-8 md:grid-cols-2 lg:grid-cols-[repeat(3,minmax(0,1fr))_minmax(max-content,1fr)] lg:gap-x-0">
               {columns.map((col, ci) => (
                 <div key={ci}>
                   {col.map((group, gi) => (
@@ -58,9 +67,23 @@ export default function HomeMarketsGlobe({ title, destinations, dragLabel, legen
                       </p>
                       <ul className={`m-0 flex list-none flex-col gap-3.5 p-0 ${group.heading ? "" : "max-md:-mt-[14px]"}`}>
                         {group.items.map((d, di) => (
-                          <li key={d.id ?? di} className="flex items-center gap-2.5 text-[17px] leading-[21px] text-ssl-ink">
+                          <li
+                            key={d.id ?? di}
+                            // w-fit: only the dot + name react to hover, not the empty rest of the column.
+                            className={`flex w-fit items-center gap-2.5 text-[17px] leading-[21px] text-ssl-ink ${onGlobe.has(d.id) ? "cursor-pointer" : ""}`}
+                            {...(onGlobe.has(d.id) && {
+                              onMouseEnter: () => onActive(d.id, "list"),
+                              onMouseLeave: () => onActive(null, "list"),
+                            })}
+                          >
                             <Dot type={d.type} size={d.type === "liner" ? 11 : 10} />
-                            {d.name}
+                            {d.link ? (
+                              <SmartLink {...d.link} className="text-inherit hover:no-underline">
+                                {d.name}
+                              </SmartLink>
+                            ) : (
+                              d.name
+                            )}
                           </li>
                         ))}
                       </ul>

@@ -5,12 +5,18 @@ import CtaButton from "@/components/ui/CtaButton";
 import CoverImage from "@/components/ui/CoverImage";
 import { toImage } from "@/lib/content";
 
+// Figma "Hero headline (letter reveal)": every letter is its own clip window, and all letters
+// wipe at the same time (timings in globals.css: --animate-hero-a / --animate-hero-b).
 function Letters({ text, anim }) {
-  return Array.from(text).map((ch, i) => (
-    <span key={i} className={`inline-block ${anim}`} style={{ animationDelay: `${i * 35 + 1500}ms` }}>
-      {ch === " " ? " " : ch}
-    </span>
-  ));
+  return Array.from(text).map((ch, i) =>
+    ch.trim() === "" ? (
+      <span key={i} className="inline-block">{"\u00A0"}</span>
+    ) : (
+      <span key={i} className={`inline-block ${anim}`}>
+        {ch}
+      </span>
+    )
+  );
 }
 
 export default function HomeHero({ data, isFirst }) {
@@ -43,7 +49,7 @@ export default function HomeHero({ data, isFirst }) {
 
       <div className="web-width pt-40 lg:pt-[180px]">
         {title_alt ? (
-          <h1 className={`${titleCls} relative h-[1.155em] overflow-hidden`} aria-label={`${title} – ${title_alt}`}>
+          <h1 className={`${titleCls} relative h-[1.155em]`} aria-label={`${title} – ${title_alt}`}>
             <span className="absolute top-0 left-0 flex" aria-hidden="true">
               <Letters text={title} anim="animate-hero-a" />
             </span>
@@ -61,8 +67,10 @@ export default function HomeHero({ data, isFirst }) {
         </div>
       </div>
 
+      {/* Figma: 672px from the top. On short or zoomed windows it moves up to stay in view
+          (never above 560px, so it can't cover the button). */}
       {scroll_label && (
-        <a href="#after-hero" className="absolute bottom-[114px] left-1/2 flex -translate-x-1/2 flex-col items-center gap-2 text-xs leading-[15px] font-semibold lg:top-[672px] lg:bottom-auto tracking-[0.06em] text-ssl-slate hover:no-underline">
+        <a href="#after-hero" className="absolute bottom-[114px] left-1/2 flex -translate-x-1/2 flex-col items-center gap-2 text-xs leading-[15px] font-semibold lg:top-[clamp(560px,calc(100svh_-_56px),672px)] lg:bottom-auto tracking-[0.06em] text-ssl-slate hover:no-underline">
           <span>{scroll_label}</span>
           <svg className="animate-nudge" width="17" height="14" viewBox="0 0 17.0001 13.5" fill="none" aria-hidden="true">
             <path d="M8.50004 12.5L1.00004 1.00001C8.00004 7.50001 13.5 3.66668 16 1.00001L8.50004 12.5Z" fill="#7899AC" fillOpacity="0.7" stroke="#7899AC" strokeOpacity="0.7" strokeLinejoin="round" />

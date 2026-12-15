@@ -20,7 +20,7 @@ Code structure (same as the caspeco project):
 ```
 src/components/
 ├── major/        Header, Footer, FooterNavColumn, MobileNavToggle,
-│                 PageBuilder (page_builder), CaseBuilder, ServiceBuilder, IndustryBuilder
+│                 PageBuilder (page_builder), CaseBuilder, ServiceBuilder, IndustryBuilder, DestinationBuilder
 ├── sections/
 │   ├── home/         one file per homepage layout (+ a client part where it is interactive)
 │   └── inner-pages/  InnerHero, ContentSection
@@ -44,7 +44,7 @@ src/lib/entries.js   CPT entry → card data
 | Services / Service | `service` | `services` | `solutions` | Title, Editor, Excerpt, Featured Image, **Page Attributes** | `/solutions/<slug>` |
 | Industries / Industry | `industry` | `industries` | `industries` | Title, Editor, Excerpt, Featured Image, **Page Attributes** | `/industries/<slug>` |
 | Team Members / Team Member | `team` | `team` | — (*Publicly Queryable* off) | Title (= name), Featured Image, **Page Attributes** | none |
-| Destinations / Destination | `destination` | `destinations` | — (*Publicly Queryable* off) | Title (= name), **Page Attributes** | none |
+| Destinations / Destination | `destination` | `destinations` | `destinations` | Title (= name), Editor, Excerpt, Featured Image, **Page Attributes** | `/destinations/<slug>` |
 
 **Page Attributes** gives each entry an *Order* number; lists are sorted by it.
 
@@ -86,7 +86,10 @@ Featured image = the photo shown when the industry is selected.
 The **title** is the name in the list ("Poland", "Central Europe", "Pacific Ocean").
 | Name | Type | Notes |
 |---|---|---|
-| `countries` | Select (multiple, searchable) | ISO country codes. Their real borders are filled on the globe and the pin is placed at their centre. Several countries = a region. Empty = list only, no pin. |
+| `countries` | Select (multiple, searchable) | ISO country codes. Their real borders are filled on the globe and the pin is placed inside them (far-off islands such as French Guiana are ignored). Several countries = a region. |
+| `pin_lat` / `pin_lng` | Number | optional pin position (latitude / longitude, North and East positive). Needed only for entries without countries (e.g. Pacific Ocean: `0` / `-150`); with no countries and no position the entry is list-only. |
+| `short_description` | Textarea | intro on the destination page when its page builder is empty |
+| `page_builder_destination` | Flexible Content | layouts of §3 (the destination page) |
 | `type` | Select | `road`, `sea`, `liner` → colour on the globe and dot in the list |
 | `region` | Select | list column: `auto` (default — from the countries' continent), `europe`, `asia`, `africa`, `americas` |
 
@@ -103,7 +106,8 @@ Field group **"Page Builder"**, Location: *Post Type = Page*:
 
 - `page_builder` — **Flexible Content**, with the layouts of §3.
 
-The CPT builders (`page_builder_case`, `page_builder_service`, `page_builder_industry`) use the
+The CPT builders (`page_builder_case`, `page_builder_service`, `page_builder_industry`,
+`page_builder_destination`) use the
 same layouts. Tip: build the layouts once in `page_builder`, then use ACF's **Clone** field
 or duplicate the field group for the CPTs.
 
@@ -158,7 +162,11 @@ Place before `markets_section`: the globe slides in under the cards.
 
 All Destinations are listed (Europe over two columns, as in Figma). The globe is drawn from real
 map data (Natural Earth): destination countries are filled, each destination gets a pin, and
-visitors can drag to rotate it.
+visitors can drag to rotate it. Hovering a name in the list turns the globe to it and opens its
+name pill; hovering inside a destination's borders opens the pill too. The list name, the pin,
+the area inside its borders and the name pill all go to the destination's own page
+(`/destinations/<slug>`, page builder `page_builder_destination`). New destinations need no
+code: add the entry and it appears in the list and on the globe.
 
 ### `casestudies_section` *(CPT Customer Case)*
 | Name | Type | Notes |

@@ -1,5 +1,5 @@
 // src/components/templates/EntryTemplate.jsx
-// Single entry of a CPT with its own page (Customer Case, Service, Industry).
+// Single entry of a CPT with its own page (Customer Case, Service, Industry, Destination).
 // Renders the CPT's page builder when filled in; otherwise a simple hero + WordPress content.
 // `entryRoute(type, Builder)` gives a route file everything it needs (see app/[lang]/solutions/[slug]/page.jsx).
 import { Suspense } from "react";

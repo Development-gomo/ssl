@@ -60,11 +60,18 @@ export async function getTeam() {
   }));
 }
 
+function toPin(lat, lng) {
+  if (lat === "" || lat == null || lng === "" || lng == null) return null;
+  const [y, x] = [Number(lat), Number(lng)];
+  return Number.isFinite(y) && Number.isFinite(x) && Math.abs(y) <= 90 && Math.abs(x) <= 180 ? [x, y] : null;
+}
+
 /**
  * Destinations: title = list name, countries = ISO alpha-2 codes (borders + pin on the globe),
  * type = road | sea | liner, region = list column ("auto" = from the countries' continent).
  */
 export async function getDestinations() {
+  const language = await getCurrentLanguage();
   return (await getEntries("destination")).map((e) => {
     const countries = (Array.isArray(e.acf?.countries) ? e.acf.countries : [e.acf?.countries]).filter(Boolean);
     const region = e.acf?.region && e.acf.region !== "auto" ? e.acf.region : regionForCountries(countries);
@@ -74,6 +81,10 @@ export async function getDestinations() {
       region,
       type: e.acf?.type || "road",
       mapIds: countries.map(toNumericId).filter(Boolean),
+      // Optional manual pin [longitude, latitude]; required for entries without countries.
+      pin: toPin(e.acf?.pin_lat, e.acf?.pin_lng),
+      // The destination's own page (/destinations/<slug>): list name, pin, area and name pill link to it.
+      link: e.slug ? { href: entryPath("destination", e.slug, language) } : null,
     };
   });
 }

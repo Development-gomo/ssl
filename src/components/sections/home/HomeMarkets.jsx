@@ -34,7 +34,7 @@ export default async function HomeMarkets({ data }) {
   return (
     <HomeMarketsGlobe
       title={data.title}
-      destinations={destinations.filter((d) => d.mapIds?.length)}
+      destinations={destinations.filter((d) => d.mapIds?.length || d.pin)}
       dragLabel={data.drag_label}
       legend={legend}
       columns={toColumns(destinations, data)}
