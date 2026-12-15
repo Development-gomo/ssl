@@ -4,7 +4,7 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Secrets (frontend/.gitignore also covers .env*)
+# Secrets
 .env*
 !.env.example
 
@@ -12,3 +12,14 @@ Thumbs.db
 node_modules/
 .next/
 *.zip
+/out/
+/build
+/coverage
+.vercel
+*.pem
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
