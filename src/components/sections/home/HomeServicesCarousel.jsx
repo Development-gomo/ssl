@@ -1,6 +1,6 @@
 "use client";
 // Services carousel (Figma "Services carousel (click arrows)"): exactly 4 cards inside the
-// 1280px content column (2 on tablet, 1 on mobile), 19px gap, arrows centred on the column
+// content column (web-width) (2 on tablet, 1 on mobile), 19px gap, arrows centred on the column
 // edges. Cards outside the window are faded out like in Figma. Hovered card turns blue.
 import { useEffect, useRef, useState } from "react";
 import CoverImage from "@/components/ui/CoverImage";
@@ -78,7 +78,7 @@ export default function HomeServicesCarousel({ services, linkLabel, afterHero })
                   style={{ width: `calc((100% - ${(perView - 1) * GAP}px) / ${perView})` }}
                 >
                   <div className="absolute inset-x-2 top-2 h-[126px] overflow-hidden rounded-md">
-                    <CoverImage image={s.image} sizes="(min-width: 1024px) 306px, (min-width: 640px) 50vw, 100vw" />
+                    <CoverImage image={s.image} sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw" />
                   </div>
                   <MaskIcon image={s.icon} height={24} className={`transition-colors duration-300 ${on ? "text-white" : "text-ssl-blue"}`} />
                   <div className="flex flex-col gap-2 py-5">

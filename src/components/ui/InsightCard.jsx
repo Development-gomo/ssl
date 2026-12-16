@@ -14,7 +14,7 @@ export default function InsightCard({ post, badge = "News", tall = false }) {
     >
       {photo && (
         <>
-          <CoverImage image={post.image} sizes="(max-width: 900px) 100vw, 420px" className="-z-20 transition-transform duration-600 group-hover:scale-[1.04]" />
+          <CoverImage image={post.image} sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw" className="-z-20 transition-transform duration-600 group-hover:scale-[1.04]" />
           <div className="absolute inset-0 -z-10 bg-[linear-gradient(247.7deg,rgba(20,26,32,0.25)_25.4%,rgba(20,26,32,0.75)_101.27%)]" />
         </>
       )}

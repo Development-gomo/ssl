@@ -163,8 +163,8 @@ Place before `markets_section`: the globe slides in under the cards.
 All Destinations are listed (Europe over two columns, as in Figma). The globe is drawn from real
 map data (Natural Earth): destination countries are filled, each destination gets a pin, and
 visitors can drag to rotate it. Hovering a name in the list turns the globe to it and opens its
-name pill; hovering inside a destination's borders opens the pill too. The list name, the pin,
-the area inside its borders and the name pill all go to the destination's own page
+name pill; hovering inside a destination's borders opens the pill too. The list names are
+hover only; the pin, the area inside its borders and the name pill go to the destination's own page
 (`/destinations/<slug>`, page builder `page_builder_destination`). New destinations need no
 code: add the entry and it appears in the list and on the globe.
 

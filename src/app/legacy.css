@@ -10,7 +10,6 @@
   --accent: #2b85bb;
   --accent-contrast: #ffffff;
   --radius: 12px;
-  --max: 1120px;
   --font: var(--font-montserrat), system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
@@ -75,9 +74,9 @@ h1 {
 
 .page-container {
   width: 100%;
-  max-width: var(--max);
+  max-width: none;
   margin: 0 auto;
-  padding: 0 16px;
+  padding: 0 var(--gutter); /* same side margin as web-width */
 }
 
 .main {

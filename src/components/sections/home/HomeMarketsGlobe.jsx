@@ -1,7 +1,6 @@
 "use client";
 // Globe with real country borders (WorldGlobe), legend and the glass destination panel.
 import { useState } from "react";
-import SmartLink from "@/components/ui/SmartLink";
 import WorldGlobe from "./WorldGlobe";
 
 const DOT = { road: "bg-ssl-blue", sea: "bg-ssl-sky", liner: "bg-[url(/figma/dot-liner.png)] bg-contain bg-center bg-no-repeat" };
@@ -18,11 +17,12 @@ export default function HomeMarketsGlobe({ title, destinations, dragLabel, legen
 
   return (
     <section className={`relative bg-ssl-bg pb-20 lg:pb-[140px] ${afterCounter ? "lg:-mt-[201px]" : ""}`}>
-      {/* Stage = the 1440px Figma frame: max 1440px, centred, scales down below that.
+      {/* The globe sits in the 1440px Figma frame (max 1440px, centred, scales down below that);
+          legend and panel follow the web width, so they keep the 80px side margin on wide screens.
           Legend at 677/1440 and panel at 730/1440 of the frame width (capped at 677px: a % padding
           is measured on the full window width, which would push the panel down on wide screens). */}
-      <div className="relative mx-auto max-w-[1440px] pt-[min(47.0139%,677px)]">
-        <div className="absolute inset-x-0 top-0 aspect-[1440/1229] [clip-path:inset(0_-100vw)]">
+      <div className="relative pt-[min(47.0139%,677px)]">
+        <div className="absolute inset-x-0 top-0 mx-auto aspect-[1440/1229] max-w-[1440px] [clip-path:inset(0_-100vw)]">
           <WorldGlobe destinations={destinations} active={active} onActive={onActive} />
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/figma/glow-1.svg" alt="" aria-hidden="true" className="pointer-events-none absolute top-[53.7%] left-[22.92%] h-[30.92%] w-[41.67%] max-w-none" />
@@ -70,20 +70,15 @@ export default function HomeMarketsGlobe({ title, destinations, dragLabel, legen
                           <li
                             key={d.id ?? di}
                             // w-fit: only the dot + name react to hover, not the empty rest of the column.
-                            className={`flex w-fit items-center gap-2.5 text-[17px] leading-[21px] text-ssl-ink ${onGlobe.has(d.id) ? "cursor-pointer" : ""}`}
+                            // Hover only (turns the globe, opens the name pill); the link is on the pill.
+                            className="flex w-fit cursor-default items-center gap-2.5 text-[17px] leading-[21px] text-ssl-ink"
                             {...(onGlobe.has(d.id) && {
                               onMouseEnter: () => onActive(d.id, "list"),
                               onMouseLeave: () => onActive(null, "list"),
                             })}
                           >
                             <Dot type={d.type} size={d.type === "liner" ? 11 : 10} />
-                            {d.link ? (
-                              <SmartLink {...d.link} className="text-inherit hover:no-underline">
-                                {d.name}
-                              </SmartLink>
-                            ) : (
-                              d.name
-                            )}
+                            {d.name}
                           </li>
                         ))}
                       </ul>

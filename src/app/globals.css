@@ -74,12 +74,10 @@
   }
 }
 
-/* Section content width (same convention as our other projects): max 1280px, centred.
-   On the 1440px Figma frame that leaves exactly 80px left and right; on smaller screens
-   the width shrinks so at least --gutter stays free on each side. */
+/* Section content width: the full window minus --gutter on each side, with no maximum, so
+   wide screens always keep exactly 80px left and right (1280px on the 1440px Figma frame). */
 @utility web-width {
   width: calc(100% - 2 * var(--gutter));
-  max-width: 1280px;
   margin-inline: auto;
 }
 
