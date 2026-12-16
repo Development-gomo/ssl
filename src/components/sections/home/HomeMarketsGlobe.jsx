@@ -17,12 +17,11 @@ export default function HomeMarketsGlobe({ title, destinations, dragLabel, legen
 
   return (
     <section className={`relative bg-ssl-bg pb-20 lg:pb-[140px] ${afterCounter ? "lg:-mt-[201px]" : ""}`}>
-      {/* The globe sits in the 1440px Figma frame (max 1440px, centred, scales down below that);
-          legend and panel follow the web width, so they keep the 80px side margin on wide screens.
+      {/* Stage = the 1440px Figma frame: max 1440px, centred, scales down below that.
           Legend at 677/1440 and panel at 730/1440 of the frame width (capped at 677px: a % padding
           is measured on the full window width, which would push the panel down on wide screens). */}
-      <div className="relative pt-[min(47.0139%,677px)]">
-        <div className="absolute inset-x-0 top-0 mx-auto aspect-[1440/1229] max-w-[1440px] [clip-path:inset(0_-100vw)]">
+      <div className="relative mx-auto max-w-[1440px] pt-[min(47.0139%,677px)]">
+        <div className="absolute inset-x-0 top-0 aspect-[1440/1229] [clip-path:inset(0_-100vw)]">
           <WorldGlobe destinations={destinations} active={active} onActive={onActive} />
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/figma/glow-1.svg" alt="" aria-hidden="true" className="pointer-events-none absolute top-[53.7%] left-[22.92%] h-[30.92%] w-[41.67%] max-w-none" />
@@ -53,7 +52,7 @@ export default function HomeMarketsGlobe({ title, destinations, dragLabel, legen
         </div>
 
         <div className="web-width relative mt-4">
-          <div className="rounded-[20px] border-[1.5px] border-white bg-white/50 px-6 py-7 shadow-glass backdrop-blur-[20px] md:px-[46px] md:pt-[42px] md:pb-12">
+          <div className="rounded-[20px] bg-white/50 px-6 py-7 shadow-glass ring-[1.5px] ring-white ring-inset backdrop-blur-[20px] md:px-12 md:pt-11 md:pb-12">
             {title && <h2 className="m-0 text-display text-black">{title}</h2>}
             {/* Figma: 4 columns on a 300px step with no gap; the last column (Africa / Americas)
                 never gets narrower than its longest name, so "Caribbean & Central America" stays on one line. */}

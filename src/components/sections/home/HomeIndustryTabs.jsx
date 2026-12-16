@@ -26,8 +26,8 @@ export default function HomeIndustryTabs({ industries, eyebrow, title, intro, bu
         <div className="mt-14 grid gap-14 lg:grid-cols-[minmax(0,756fr)_minmax(0,468fr)]">
           <div className="relative min-h-[480px] overflow-hidden rounded-lg md:min-h-[432px]">
             {industries.map((ind, i) => (
-              <div key={ind.id ?? i} aria-hidden={i !== active} className={`absolute inset-0 transition-opacity duration-500 ${i === active ? "opacity-100" : "opacity-0"}`}>
-                <CoverImage image={ind.image} sizes="(max-width: 1023px) 100vw, 60vw" />
+              <div key={ind.id ?? i} aria-hidden={i !== active} className={`absolute inset-0 transition-opacity duration-500 ${i === active ? "opacity-100" : "pointer-events-none opacity-0"}`}>
+                <CoverImage image={ind.image} sizes="(max-width: 1000px) 100vw, 756px" />
               </div>
             ))}
             <div key={active} className="absolute bottom-6 left-6 flex w-[min(384px,calc(100%-48px))] animate-rise flex-col items-start gap-4 rounded-lg border border-white bg-white/60 p-6 shadow-glass backdrop-blur-[20px]">

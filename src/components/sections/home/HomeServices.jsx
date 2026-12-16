@@ -7,5 +7,5 @@ import HomeServicesCarousel from "./HomeServicesCarousel";
 export default async function HomeServices({ data }) {
   const services = await getServiceCards(data.services);
   if (!services.length) return null;
-  return <HomeServicesCarousel services={services} linkLabel={data.link_label || "Learn more"} afterHero={data._prev === "home_hero"} />;
+  return <HomeServicesCarousel services={services} linkLabel={data.link_label || "Learn more"} afterHero={data._prev === "home_hero"} beforeIntro={data._next === "intro_section"} />;
 }

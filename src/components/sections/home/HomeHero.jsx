@@ -44,7 +44,7 @@ export default function HomeHero({ data, isFirst }) {
             <source src={video.url} type={video.mime_type || "video/mp4"} />
           </video>
         )}
-        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(6,18,28,0.55)_0%,rgba(6,18,28,0.2)_45%,rgba(6,18,28,0.85)_100%)]" />
+        <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(6,18,28,0.55)_0%,rgba(6,18,28,0.2)_45%,rgba(6,18,28,0.85)_100%)]" />
       </div>
 
       <div className="web-width pt-40 lg:pt-[180px]">

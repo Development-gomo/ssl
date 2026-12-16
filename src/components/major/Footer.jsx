@@ -73,13 +73,13 @@ export default async function Footer() {
 
           {(o.head_office_address || socials.length > 0) && (
             <div className="col-span-2 sm:w-[228px]">
-              {o.head_office_title && <p className="m-0 mb-3 text-lg leading-[26px] font-medium">{o.head_office_title}</p>}
+              {o.head_office_title && <p className="m-0 mb-3 text-lg leading-7 font-medium">{o.head_office_title}</p>}
               {o.head_office_address && (
                 <address className="mb-4 text-sm leading-6 not-italic text-white/70">
                   <RichText text={o.head_office_address} />
                 </address>
               )}
-              {o.social_title && <p className="m-0 mb-3 text-lg leading-[26px] font-medium">{o.social_title}</p>}
+              {o.social_title && <p className="m-0 mb-0.5 text-lg leading-7 font-medium">{o.social_title}</p>}
               {socials.length > 0 && (
                 <ul className="m-0 flex list-none flex-wrap items-center gap-2 p-0">
                   {socials.map((item) => (
@@ -114,7 +114,7 @@ export default async function Footer() {
       )}
 
       <div className="web-width">
-        <div className="flex min-h-[49px] flex-wrap items-start justify-between gap-3 border-t border-white/20 pt-[15px] pb-3">
+        <div className="flex min-h-[49px] flex-wrap items-start justify-between gap-3 pt-4 pb-3 shadow-[inset_0_1px_0_rgba(255,255,255,0.2)]">
           <p className="m-0 text-sm text-white/50">{o.copyright}</p>
           {legal.length > 0 && (
             <ul className="m-0 flex list-none items-center p-0 opacity-50">

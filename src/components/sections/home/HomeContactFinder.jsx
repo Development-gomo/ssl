@@ -18,7 +18,7 @@ export default async function HomeContactFinder({ data }) {
     <section className="relative isolate py-[72px] text-white md:min-h-[728px] md:py-[100px]">
       <div className="absolute inset-0 -z-10">
         <CoverImage image={data.background_image} />
-        <div className="absolute inset-0 bg-[linear-gradient(58.9deg,rgba(0,0,0,0.75)_0.76%,rgba(0,0,0,0.25)_60.37%)]" />
+        <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(58.9deg,rgba(0,0,0,0.75)_0.76%,rgba(0,0,0,0.25)_60.37%)]" />
       </div>
       <div className="web-width flex flex-col justify-between gap-12 lg:flex-row">
         <div className="flex flex-col justify-between gap-12">

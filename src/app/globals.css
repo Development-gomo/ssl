@@ -1,5 +1,8 @@
 @import "tailwindcss";
 @import "./legacy.css" layer(base);
+/* Swiper (sliders): in the base layer, so Tailwind classes on the slides win. */
+@import "swiper/css" layer(base);
+@import "swiper/css/a11y" layer(base);
 
 /* ==================================================================
    SSL design tokens (Figma "SSL_Web_development_File").
@@ -74,10 +77,12 @@
   }
 }
 
-/* Section content width: the full window minus --gutter on each side, with no maximum, so
-   wide screens always keep exactly 80px left and right (1280px on the 1440px Figma frame). */
+/* Section content width (same convention as our other projects): max 1280px, centred.
+   On the 1440px Figma frame that leaves exactly 80px left and right; on smaller screens
+   the width shrinks so at least --gutter stays free on each side. */
 @utility web-width {
   width: calc(100% - 2 * var(--gutter));
+  max-width: 1280px;
   margin-inline: auto;
 }
 

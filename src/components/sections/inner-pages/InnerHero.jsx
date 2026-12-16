@@ -13,7 +13,7 @@ export default function InnerHero({ data, entry, isFirst }) {
     <section data-hero-first={isFirst || undefined} className="relative isolate flex min-h-[520px] items-end text-white">
       <div className="absolute inset-0 -z-10 bg-ssl-navy">
         <CoverImage image={image} priority={isFirst} />
-        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(6,18,28,0.55)_0%,rgba(6,18,28,0.3)_45%,rgba(6,18,28,0.85)_100%)]" />
+        <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(6,18,28,0.55)_0%,rgba(6,18,28,0.3)_45%,rgba(6,18,28,0.85)_100%)]" />
       </div>
       <div className="web-width flex flex-col items-start gap-5 pt-40 pb-16">
         <Eyebrow light>{data.eyebrow}</Eyebrow>

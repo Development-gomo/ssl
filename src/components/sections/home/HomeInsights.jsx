@@ -30,7 +30,7 @@ export default async function HomeInsights({ data }) {
         <SectionHead eyebrow={data.eyebrow} title={data.title} titleClass="max-w-[682px]">
           <CtaButton link={data.button} />
         </SectionHead>
-        <ul className="m-0 mt-14 grid list-none auto-rows-[300px] grid-cols-1 gap-4 p-0 md:grid-cols-2 lg:grid-cols-[413fr_413fr_416fr] lg:gap-x-[19px]">
+        <ul className="m-0 mt-14 grid list-none auto-rows-[300px] grid-cols-1 gap-4 p-0 md:grid-cols-2 lg:grid-cols-3">
           {posts.map((p, i) => (
             <InsightCard key={p.id ?? i} post={p} badge={data.badge_label || "News"} tall={posts.length >= 3 && i === posts.length - 1} />
           ))}
