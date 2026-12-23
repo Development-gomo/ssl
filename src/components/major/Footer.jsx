@@ -33,8 +33,15 @@ export default async function Footer() {
     <footer className="relative isolate min-w-0 overflow-hidden bg-black text-white">
       {/* Port photo via next/image (sharp, right-sized WebP/AVIF at quality 90) instead of a CSS
           background, which always loaded the original file as-is. Fades to black below. */}
-      <div className="absolute inset-x-0 top-0 -z-10 h-[1183px] bg-white">
-        {bg && <CoverImage image={bg} sizes="100vw" className="object-top" />}
+      {/* Figma footer: the photo is 1890 × 945 in the 1440 frame (131.25% of the width), centred,
+          its top 43px above the footer. It grows with wider screens and never gets smaller than
+          that, so phones show the same crop around the road. */}
+      <div className="absolute inset-x-0 top-0 -z-10 h-[1183px] overflow-hidden bg-white">
+        {bg && (
+          <div className="absolute top-0 left-1/2 aspect-[2/1] w-[max(131.25%,1890px)] -translate-x-1/2 -translate-y-[4.55%]">
+            <CoverImage image={bg} sizes="max(131.25vw, 1890px)" />
+          </div>
+        )}
         <div
           className="pointer-events-none absolute inset-0"
           style={{ background: "linear-gradient(180deg, rgba(255,255,255,0) 0.19%, rgba(145,145,145,0.004) 10.1%, rgba(0,0,0,0) 26.32%, #000 57.98%)" }}
