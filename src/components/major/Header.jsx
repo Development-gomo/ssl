@@ -44,7 +44,7 @@ export default async function Header() {
 
         {(menu.length > 0 || secondary) && (
         <nav aria-label={dict.nav.mainNavigation} className="order-4 hidden w-full pb-4 nav:absolute nav:top-8 nav:left-1/2 nav:order-none nav:block nav:w-auto nav:-translate-x-1/2 nav:pb-0 [.nav-open_&]:block">
-          <ul className="m-0 flex list-none flex-col items-stretch gap-1 rounded-md border-[0.5px] border-white/54 bg-white/12 p-3 backdrop-blur-md nav:h-12 nav:flex-row nav:items-center nav:gap-7 nav:py-0 nav:pr-1 nav:pl-6">
+          <ul className="m-0 flex list-none flex-col items-stretch gap-1 rounded-md border-[0.1px] border-white/50 bg-white/12 p-3 backdrop-blur-md nav:h-12 nav:flex-row nav:items-center nav:gap-7 nav:py-0 nav:pr-1 nav:pl-6">
             {menu.map((item) => {
               const kids = item.children || [];
               return (

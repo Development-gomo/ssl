@@ -7,6 +7,10 @@ import { entryPath, getEntries } from "./wordpress";
 import { relationIds, toImage } from "./content";
 import { stripHtml } from "./utils";
 import { regionForCountries, toNumericId } from "./countries";
+import { localizePath } from "./languages-config";
+
+/** The "Our people" page; each person's card there has id = the team member's slug. */
+export const OUR_PEOPLE_PATH = "/our-people";
 
 const text = (v) => stripHtml(v || "");
 
@@ -49,13 +53,19 @@ export async function getCaseCards(ids, perPage = 6) {
 }
 
 /** Team members; `services` = IDs of the Service entries they handle. */
-export async function getTeam() {
-  return (await getEntries("team")).map((e) => ({
+export async function getTeam(ids) {
+  const language = await getCurrentLanguage();
+  const list = relationIds(ids);
+  return (await getEntries("team", { ids: list.length ? list : undefined })).map((e) => ({
     id: e.id,
     name: text(e.title),
     role: e.acf?.role || "",
     location: e.acf?.location || "",
-    link: e.acf?.contact_link || (e.acf?.email ? { url: `mailto:${e.acf.email}`, title: e.acf.email, target: "" } : null),
+    // Their card on the Our people page (QA Dec 2026); `contact_link` still overrides it.
+    link: e.acf?.contact_link || (e.slug ? { url: `${localizePath(OUR_PEOPLE_PATH, language)}#${e.slug}`, title: text(e.title), target: "" } : null),
+    slug: e.slug || "",
+    email: e.acf?.email || "",
+    image: e.featuredImage,
     services: relationIds(e.acf?.services),
   }));
 }

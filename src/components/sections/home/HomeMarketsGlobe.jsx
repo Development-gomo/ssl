@@ -2,6 +2,7 @@
 // Globe with real country borders (WorldGlobe), legend and the glass destination panel.
 import { useState } from "react";
 import WorldGlobe from "./WorldGlobe";
+import SmartLink from "@/components/ui/SmartLink";
 
 const DOT = { road: "bg-ssl-blue", sea: "bg-ssl-sky", liner: "bg-[url(/figma/dot-liner.png)] bg-contain bg-center bg-no-repeat" };
 
@@ -69,15 +70,24 @@ export default function HomeMarketsGlobe({ title, destinations, dragLabel, legen
                           <li
                             key={d.id ?? di}
                             // w-fit: only the dot + name react to hover, not the empty rest of the column.
-                            // Hover only (turns the globe, opens the name pill); the link is on the pill.
-                            className="flex w-fit cursor-default items-center gap-2.5 text-[17px] leading-[21px] text-ssl-ink"
+                            // Hover turns the globe and opens the name pill; a click opens the destination page.
+                            className="w-fit text-[17px] leading-[21px] text-ssl-ink"
                             {...(onGlobe.has(d.id) && {
                               onMouseEnter: () => onActive(d.id, "list"),
                               onMouseLeave: () => onActive(null, "list"),
                             })}
                           >
-                            <Dot type={d.type} size={d.type === "liner" ? 11 : 10} />
-                            {d.name}
+                            {d.link ? (
+                              <SmartLink {...d.link} className="flex items-center gap-2.5 text-inherit transition-colors duration-200 hover:text-ssl-blue hover:no-underline">
+                                <Dot type={d.type} size={d.type === "liner" ? 11 : 10} />
+                                {d.name}
+                              </SmartLink>
+                            ) : (
+                              <span className="flex cursor-default items-center gap-2.5">
+                                <Dot type={d.type} size={d.type === "liner" ? 11 : 10} />
+                                {d.name}
+                              </span>
+                            )}
                           </li>
                         ))}
                       </ul>

@@ -60,7 +60,7 @@ export default function Dropdown({ label, options, value, onChange, className = 
       >
         <span className="text-sm leading-6 opacity-70">{label}</span>
         <span className="flex min-w-0 items-center gap-1">
-          <span className="truncate text-base font-semibold">{options[value]}</span>
+          <span className="truncate text-base font-medium">{options[value]}</span>
           <svg className={`shrink-0 transition-transform duration-200 ${open ? "rotate-180" : ""}`} width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
             <path d="M4 7.33333L8 11.3333L12 7.33333" strokeWidth="1.5" strokeLinecap="round" stroke="white" />
           </svg>

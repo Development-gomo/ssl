@@ -16,6 +16,7 @@ import HomeContactFinder from "../sections/home/HomeContactFinder";
 import HomeInsights from "../sections/home/HomeInsights";
 import InnerHero from "../sections/inner-pages/InnerHero";
 import ContentSection from "../sections/inner-pages/ContentSection";
+import TeamSection from "../sections/inner-pages/TeamSection";
 
 /** ACF layout name → section component. Add new layouts here. */
 export const SECTIONS = {
@@ -30,6 +31,7 @@ export const SECTIONS = {
   insights_section: HomeInsights,
   hero_section: InnerHero,
   content_section: ContentSection,
+  team_section: TeamSection,
 };
 
 /** acf_fc_layout → _layout, plus _prev/_next so a section can adapt to its neighbours. */

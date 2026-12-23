@@ -504,6 +504,19 @@ function ssl_hc_layouts( $b ) {
 		)
 	);
 
+	$p                      = "{$b}_team_section";
+	$l['team_section'] = ssl_hc_layout(
+		$b,
+		'team_section',
+		'Our people (team members)',
+		array(
+			ssl_hc_text( $p, 'eyebrow', 'Eyebrow' ),
+			ssl_hc_title( $p ),
+			ssl_hc_textarea( $p, 'intro', 'Intro' ),
+			ssl_hc_relationship( $p, 'members', 'Team members', 'team', 'Which people to show, in this order. Empty = all team members (sorted by Order). Each card can be linked as /our-people#<slug>; the "Find your contact" arrows link there.' ),
+		)
+	);
+
 	$p                         = "{$b}_content_section";
 	$l['content_section'] = ssl_hc_layout(
 		$b,

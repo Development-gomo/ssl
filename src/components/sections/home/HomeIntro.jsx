@@ -16,9 +16,11 @@ export default function HomeIntro({ data }) {
           <Eyebrow className="self-start md:mt-2.5">{eyebrow}</Eyebrow>
           <div>
             {lead && <p className="m-0 text-xl leading-7 font-semibold">{lead}</p>}
-            {text && <p className="mt-[22px] mb-0 text-base leading-6">{text}</p>}
+            {/* QA: 22px / 32px measured between the visible text. The line-height adds 4px above and
+                below each text line (20/28 and 16/24), so the box gaps are 14px and 28px. */}
+            {text && <p className="mt-3.5 mb-0 text-base leading-6">{text}</p>}
             {button && (
-              <div className="mt-8">
+              <div className="mt-7">
                 <CtaButton link={button} />
               </div>
             )}

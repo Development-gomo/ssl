@@ -78,8 +78,8 @@ Featured image = the photo shown when the industry is selected.
 |---|---|---|
 | `role` | Text | `Road transport specialist` |
 | `location` | Text | `Gothenburg` |
-| `email` | Email | used when `contact_link` is empty |
-| `contact_link` | Link | optional (`tel:…`, profile page …) |
+| `email` | Email | shown on the Our people card |
+| `contact_link` | Link | optional; replaces the "Find your contact" arrow link (default: `/our-people#<slug>`) |
 | `services` | Relationship → Service | the services this person is a contact for ("Find your contact") |
 
 ### Field group "Destination details" — Post Type = Destination
@@ -219,6 +219,20 @@ Each option lists the Team Members whose `services` field contains that service.
 | `title` | Textarea | empty = page title |
 | `intro` | Textarea | |
 | `button` | Link | |
+
+### `team_section` *(CPT Team Member)* — "Our people"
+| Name | Type | Notes |
+|---|---|---|
+| `eyebrow` | Text | |
+| `title` | Textarea | |
+| `intro` | Textarea | |
+| `members` | Relationship → Team Member | which people, in this order; empty = all (sorted by Order) |
+
+One card per person (Featured Image, name, role · location, email). Each card has `id` = the team
+member's slug, so `/our-people#jason-marverick` opens the page on that card and highlights it.
+The arrows in `contact_finder_section` link there (path in `OUR_PEOPLE_PATH`, `src/lib/entries.js`),
+so the page must be a WordPress page with the slug `our-people` that uses this layout.
+A team member's `contact_link`, when filled, overrides that link.
 
 ### `content_section`
 | Name | Type |

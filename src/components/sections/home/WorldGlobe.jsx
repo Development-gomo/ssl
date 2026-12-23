@@ -9,8 +9,9 @@
 //    and right. On wider screens the globe grows with the window, so it is always cut the same way.
 //    Mouse enter → zooms out to Ø1129 at x 156, y 100 (Smart Animate, ease in-out, 1.2 s);
 //    mouse leave → back to landing (1 s).
-//  - Drag: steps through "Rotation=0°…345°" (15° apart, 0.12 s each). Here every drag step moves
-//    a target angle and one continuous easing loop follows it, so a full 360° turn stays smooth.
+//  - Drag (QA Dec 2026): free rotation in every direction (sideways, up/down, diagonally). The drag
+//    moves target angles and one continuous easing loop follows them. The tilt stops short of the
+//    poles so the globe never flips over.
 //  - Tag hover (0.15 s ease-out): dot 10 → 12 px, white/#0B1620 → #2B85BB/white,
 //    name pill fades in and slides up 12 px.
 // Extra: hovering a name in the destination list turns the globe to it and opens its name pill;
@@ -33,8 +34,7 @@ const ZOOMED_OUT = { r: 564.5, cx: 720.5, cy: 664.5 };
 const START = [-17, -33]; // view centre 33°N 17°E, from the Figma tag positions
 const EUROPE_Y = 631; // where Central Europe (50°N) sits in the Figma landing view, just above the panel
 const PIN_Y = 600; // where a destination picked in the list is turned to (above the glass panel)
-const STEP_DEG = 15;
-const STEP_PX = 40; // canvas px of drag per 15° step
+const MAX_TILT = 80; // degrees the view centre may move north/south while dragging
 const FOLLOW = 0.16; // easing per 60 fps frame towards the target angles
 const RESET_MS = 600; // after leaving the list, turn back to the landing view
 // Turning to a destination (and back): ease in-out like the Figma globe zoom, 1 s + 3 ms per degree.
@@ -236,6 +236,7 @@ export default function WorldGlobe({ destinations, active, onActive }) {
   }, [draw]);
   useEffect(() => {
     tickRef.current = (now) => {
+      frame.current = 0;
       const a = anim.current;
       const dt = a.last ? Math.min(64, now - a.last) : 16.7;
       a.last = now;
@@ -273,12 +274,14 @@ export default function WorldGlobe({ destinations, active, onActive }) {
         }
       }
 
-      drawRef.current();
-      if (busy) frame.current = requestAnimationFrame(tickRef.current);
-      else {
-        frame.current = 0;
-        a.last = 0;
+      try {
+        drawRef.current();
+      } catch (err) {
+        // A failed frame must never stop the loop (that froze the globe until a page refresh).
+        if (process.env.NODE_ENV !== "production") console.error(err);
       }
+      if (busy) frame.current = requestAnimationFrame(tickRef.current);
+      else a.last = 0;
     };
   }, []);
 
@@ -327,13 +330,26 @@ export default function WorldGlobe({ destinations, active, onActive }) {
   useEffect(() => {
     draw();
   }, [draw]);
-  useEffect(
-    () => () => {
+  // Background tabs pause requestAnimationFrame: drop the pending frame and redraw when the
+  // tab is shown again, so the globe never waits on a frame that will not come.
+  useEffect(() => {
+    const onVisible = () => {
+      if (document.hidden) return;
       cancelAnimationFrame(frame.current);
+      frame.current = 0;
+      anim.current.last = 0;
+      kick();
+    };
+    document.addEventListener("visibilitychange", onVisible);
+    window.addEventListener("pageshow", onVisible);
+    return () => {
+      document.removeEventListener("visibilitychange", onVisible);
+      window.removeEventListener("pageshow", onVisible);
+      cancelAnimationFrame(frame.current);
+      frame.current = 0;
       clearTimeout(resetTimer.current);
-    },
-    []
-  );
+    };
+  }, [kick]);
 
   /** Smooth, timed turn of the globe (the follow loop is only for dragging). */
   const turnTo = useCallback((lambda, phi) => {
@@ -422,19 +438,27 @@ export default function WorldGlobe({ destinations, active, onActive }) {
     a.turn = null;
     a.target = a.lambda;
     a.targetPhi = a.phi;
-    drag.current = { x: e.clientX, x0: e.clientX, scale: layout.current.lw / e.currentTarget.getBoundingClientRect().width };
+    drag.current = {
+      x: e.clientX,
+      y: e.clientY,
+      x0: e.clientX,
+      y0: e.clientY,
+      scale: layout.current.lw / e.currentTarget.getBoundingClientRect().width,
+    };
     moved.current = false;
     e.currentTarget.setPointerCapture(e.pointerId);
   };
   const onPointerMove = (e) => {
     const d = drag.current;
     if (!d) return hitTest(e);
-    if (Math.abs(e.clientX - d.x0) > 5) moved.current = true;
-    const dx = (e.clientX - d.x) * d.scale;
-    if (Math.abs(dx) < STEP_PX) return;
-    const steps = Math.trunc(dx / STEP_PX);
-    d.x += (steps * STEP_PX) / d.scale;
-    anim.current.target += steps * STEP_DEG;
+    if (Math.hypot(e.clientX - d.x0, e.clientY - d.y0) > 5) moved.current = true;
+    const a = anim.current;
+    // The surface under the pointer follows it: 1 px of drag = 1 px along the globe's face.
+    const degPerPx = (180 / Math.PI / a.view.r) * d.scale;
+    a.target += (e.clientX - d.x) * degPerPx;
+    a.targetPhi = Math.max(-MAX_TILT, Math.min(MAX_TILT, a.targetPhi - (e.clientY - d.y) * degPerPx));
+    d.x = e.clientX;
+    d.y = e.clientY;
     kick();
   };
   const onPointerUp = () => {
@@ -466,6 +490,7 @@ export default function WorldGlobe({ destinations, active, onActive }) {
         onPointerMove={onPointerMove}
         onPointerUp={onPointerUp}
         onPointerCancel={onPointerUp}
+        onLostPointerCapture={onPointerUp}
         onClick={onClick}
         role="img"
         aria-label={destinations.map((d) => d.name).join(", ")}

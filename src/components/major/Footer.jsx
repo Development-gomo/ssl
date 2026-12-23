@@ -10,6 +10,7 @@ import { getMenu, getSiteOptions } from "@/lib/wordpress";
 import { stripHtml } from "@/lib/utils";
 import { buttonLink, footerColumnsFromOptions, linksFromOptions, socialLinksFromOptions, toImage } from "@/lib/content";
 import CtaButton from "@/components/ui/CtaButton";
+import CoverImage from "@/components/ui/CoverImage";
 import RichText from "@/components/ui/RichText";
 import SmartLink from "@/components/ui/SmartLink";
 import FooterNavColumn from "./FooterNavColumn";
@@ -30,14 +31,15 @@ export default async function Footer() {
 
   return (
     <footer className="relative isolate min-w-0 overflow-hidden bg-black text-white">
-      <div
-        className="absolute inset-x-0 top-0 -z-10 h-[1183px]"
-        style={{
-          background: `linear-gradient(180deg, rgba(255,255,255,0) 0.19%, rgba(145,145,145,0.004) 10.1%, rgba(0,0,0,0) 26.32%, #000 57.98%)${
-            bg ? `, url("${bg.url}") center top / cover no-repeat` : ""
-          }, #fff`,
-        }}
-      />
+      {/* Port photo via next/image (sharp, right-sized WebP/AVIF at quality 90) instead of a CSS
+          background, which always loaded the original file as-is. Fades to black below. */}
+      <div className="absolute inset-x-0 top-0 -z-10 h-[1183px] bg-white">
+        {bg && <CoverImage image={bg} sizes="100vw" className="object-top" />}
+        <div
+          className="pointer-events-none absolute inset-0"
+          style={{ background: "linear-gradient(180deg, rgba(255,255,255,0) 0.19%, rgba(145,145,145,0.004) 10.1%, rgba(0,0,0,0) 26.32%, #000 57.98%)" }}
+        />
+      </div>
 
       {(o.footer_cta_heading || o.footer_cta_text) && (
         <div className="web-width pt-20 text-center md:pt-32">

@@ -970,6 +970,55 @@
                         "min": "",
                         "max": ""
                     },
+                    "layout_page_builder_team_section": {
+                        "key": "layout_page_builder_team_section",
+                        "name": "team_section",
+                        "label": "Our people (team members)",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_team_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_team_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_team_section_intro",
+                                "name": "intro",
+                                "label": "Intro",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_team_section_members",
+                                "name": "members",
+                                "label": "Team members",
+                                "type": "relationship",
+                                "instructions": "Which people to show, in this order. Empty = all team members (sorted by Order). Each card can be linked as /our-people#<slug>; the \"Find your contact\" arrows link there.",
+                                "post_type": [
+                                    "team"
+                                ],
+                                "filters": [
+                                    "search"
+                                ],
+                                "return_format": "id"
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
                     "layout_page_builder_content_section": {
                         "key": "layout_page_builder_content_section",
                         "name": "content_section",
@@ -1646,6 +1695,55 @@
                                 "type": "link",
                                 "instructions": "",
                                 "return_format": "array"
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_case_team_section": {
+                        "key": "layout_page_builder_case_team_section",
+                        "name": "team_section",
+                        "label": "Our people (team members)",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_case_team_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_team_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_team_section_intro",
+                                "name": "intro",
+                                "label": "Intro",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_case_team_section_members",
+                                "name": "members",
+                                "label": "Team members",
+                                "type": "relationship",
+                                "instructions": "Which people to show, in this order. Empty = all team members (sorted by Order). Each card can be linked as /our-people#<slug>; the \"Find your contact\" arrows link there.",
+                                "post_type": [
+                                    "team"
+                                ],
+                                "filters": [
+                                    "search"
+                                ],
+                                "return_format": "id"
                             }
                         ],
                         "min": "",
@@ -2332,6 +2430,55 @@
                         "min": "",
                         "max": ""
                     },
+                    "layout_page_builder_service_team_section": {
+                        "key": "layout_page_builder_service_team_section",
+                        "name": "team_section",
+                        "label": "Our people (team members)",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_service_team_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_team_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_team_section_intro",
+                                "name": "intro",
+                                "label": "Intro",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_service_team_section_members",
+                                "name": "members",
+                                "label": "Team members",
+                                "type": "relationship",
+                                "instructions": "Which people to show, in this order. Empty = all team members (sorted by Order). Each card can be linked as /our-people#<slug>; the \"Find your contact\" arrows link there.",
+                                "post_type": [
+                                    "team"
+                                ],
+                                "filters": [
+                                    "search"
+                                ],
+                                "return_format": "id"
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
                     "layout_page_builder_service_content_section": {
                         "key": "layout_page_builder_service_content_section",
                         "name": "content_section",
@@ -3013,6 +3160,55 @@
                         "min": "",
                         "max": ""
                     },
+                    "layout_page_builder_industry_team_section": {
+                        "key": "layout_page_builder_industry_team_section",
+                        "name": "team_section",
+                        "label": "Our people (team members)",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_industry_team_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_team_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_team_section_intro",
+                                "name": "intro",
+                                "label": "Intro",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_industry_team_section_members",
+                                "name": "members",
+                                "label": "Team members",
+                                "type": "relationship",
+                                "instructions": "Which people to show, in this order. Empty = all team members (sorted by Order). Each card can be linked as /our-people#<slug>; the \"Find your contact\" arrows link there.",
+                                "post_type": [
+                                    "team"
+                                ],
+                                "filters": [
+                                    "search"
+                                ],
+                                "return_format": "id"
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
                     "layout_page_builder_industry_content_section": {
                         "key": "layout_page_builder_industry_content_section",
                         "name": "content_section",
@@ -3689,6 +3885,55 @@
                                 "type": "link",
                                 "instructions": "",
                                 "return_format": "array"
+                            }
+                        ],
+                        "min": "",
+                        "max": ""
+                    },
+                    "layout_page_builder_destination_team_section": {
+                        "key": "layout_page_builder_destination_team_section",
+                        "name": "team_section",
+                        "label": "Our people (team members)",
+                        "display": "block",
+                        "sub_fields": [
+                            {
+                                "key": "field_page_builder_destination_team_section_eyebrow",
+                                "name": "eyebrow",
+                                "label": "Eyebrow",
+                                "type": "text",
+                                "instructions": ""
+                            },
+                            {
+                                "key": "field_page_builder_destination_team_section_title",
+                                "name": "title",
+                                "label": "Title",
+                                "type": "textarea",
+                                "instructions": "Wrap words in *asterisks* to highlight them. Line breaks are kept.",
+                                "rows": 2,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_destination_team_section_intro",
+                                "name": "intro",
+                                "label": "Intro",
+                                "type": "textarea",
+                                "instructions": "",
+                                "rows": 3,
+                                "new_lines": ""
+                            },
+                            {
+                                "key": "field_page_builder_destination_team_section_members",
+                                "name": "members",
+                                "label": "Team members",
+                                "type": "relationship",
+                                "instructions": "Which people to show, in this order. Empty = all team members (sorted by Order). Each card can be linked as /our-people#<slug>; the \"Find your contact\" arrows link there.",
+                                "post_type": [
+                                    "team"
+                                ],
+                                "filters": [
+                                    "search"
+                                ],
+                                "return_format": "id"
                             }
                         ],
                         "min": "",
